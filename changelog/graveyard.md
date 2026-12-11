@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🪦 The free-tier graveyard (26)
+# 🪦 The free-tier graveyard (27)
 
 Free tiers that are **gone**. Kept here so you stop finding them in old blog posts, and so you can see how fast "free" changes. If one comes back, it moves back to the [provider list](../providers/README.md).
 
@@ -13,6 +13,7 @@ Free tiers that are **gone**. Kept here so you stop finding them in old blog pos
 | **Ollama Cloud** | 2026-11-21 | — | [site](https://ollama.com/cloud) |
 | **Mistral (La Plateforme)** | 2026-11-21 | — | [site](https://console.mistral.ai/) |
 | **LLM7.io** | 2026-11-21 | — | [site](https://llm7.io) |
+| **Upstage** | 2026-11-12 | The $10 sign-up welcome credit ended on November 12, 2026 (official Upstage Console changelog); new accounts no longer receive it, and API access now requires prepaid credits or a registered payment method. | [site](https://console.upstage.ai/) |
 | **Onomeo** | 2026-11-04 | Onomeo's model catalog (onomeo.com/models, Nov 4, 2026) lists only paid models and shows the free-chat, free-code and free-vision models as removed. Earned rewards now only apply in its web chat. 15 models moved to 'no… | [site](https://onomeo.com) |
 | **Nebius (Token Factory)** | 2026-11-04 | Nebius Token Factory now requires a bank card to finish onboarding and its billing documentation no longer mentions a sign-up trial credit (only promo codes and the Nebius Builder Program, by application). Reported by… | [site](https://tokenfactory.nebius.com/) |
 | **AI21 Labs** | 2026-11-04 | AI21 officially sunset the Jamba API, AI21 Maestro API and File Library on August 9, 2026 (docs.ai21.com/august-deprecation-notice). The $10 trial credit no longer gives API access to Jamba. | [site](https://docs.ai21.com/) |

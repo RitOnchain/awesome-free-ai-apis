@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-11",
+    "change": "Free tier ended",
+    "provider": "Upstage",
+    "models": "",
+    "details": "The $10 sign-up welcome credit ended on November 12, 2026 (official Upstage Console changelog); new accounts no longer receive it, and API access now requires prepaid credits or a registered payment method.",
+    "website": "https://console.upstage.ai/"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",

@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🔑 All 89 free AI API providers
+# 🔑 All 88 free AI API providers
 
-Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 82 of them need **no credit card**. Last verified **2026-12-10**.
+Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 81 of them need **no credit card**. Last verified **2026-12-10**.
 
 **Jump to:** [🟢 Permanent free tier](#-permanent-free-tier) · [🔁 Renewable credits](#-renewable-credits) · [🎁 One-time trial](#-one-time-trial) · [By category](#by-category)
 
@@ -106,7 +106,6 @@ Every provider in this list gives you **free API access** today: a permanent fre
 | [Cerebrium](../providers/cerebrium.md) | 🎁 Trial | No sign-up credit shown on the pricing page (Hobby plan: free platform, compute billed… | Pay-per-second compute | ✉️ Email | — | — | — | [Get key](https://www.cerebrium.ai/) |
 | [Mixedbread](../providers/mixedbread.md) 🆕 | 🎁 Trial | $5 one-time credit on the free Starter plan, no card | Limited on Starter | ✉️ Email | ✅ | — | — | [Get key](https://platform.mixedbread.com/) |
 | [Replicate](../providers/replicate.md) | 🎁 Trial | Limited free runs on select models; Duration: One-time | Varies by model | ✉️ Email | — | — | — | [Get key](https://replicate.com/) |
-| [Upstage](../providers/upstage.md) | 🎁 Trial | $10 sign-up credit (announced by Upstage; not shown on the pricing page, verify);… | Per-second limits by usage tier (see upstage.ai/pricing) | ✉️ Email | ✅ | — | — | [Get key](https://console.upstage.ai/) |
 | [Hyperbolic](../providers/hyperbolic.md) | 🎁 Trial | $1 after phone verification (Free Tier); Duration: One-time | 300 requests/minute per API key | 📱 Phone | ✅ | — | 5 | [Get key](https://app.hyperbolic.xyz/) |
 | [Volcengine Ark (ByteDance Doubao)](../providers/volcengine-ark.md) | 🎁 Trial | Free trial token quota for new accounts (amount not published) | Up to 500 RPM and 1M TPM for the listed models (not guaranteed) | 📱 Phone | ✅ | — | 3 | [Get key](https://www.volcengine.com/product/ark) |
 | [Sarvam AI](../providers/sarvam-ai.md) | 🎁 Trial | INR 100 free credits on signup; Duration: One-time; credits do not expire (per… | Not published | 📱 Phone | ✅ | — | 2 | [Get key](https://www.sarvam.ai/api-pricing) |

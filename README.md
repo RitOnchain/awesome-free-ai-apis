@@ -11,9 +11,9 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-free-ai-apis)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis/stargazers)
-[![Providers](https://img.shields.io/badge/free_providers-89-D97757?style=flat-square)](providers/README.md)
+[![Providers](https://img.shields.io/badge/free_providers-88-D97757?style=flat-square)](providers/README.md)
 [![Models](https://img.shields.io/badge/free_models-458-D97757?style=flat-square)](models/README.md)
-[![No card](https://img.shields.io/badge/no_credit_card-82-D97757?style=flat-square)](providers/no-card.md)
+[![No card](https://img.shields.io/badge/no_credit_card-81-D97757?style=flat-square)](providers/no-card.md)
 [![Verified](https://img.shields.io/badge/last_verified-2026--12--10-1f7a5a?style=flat-square)](changelog/free-tier-changes.md)
 [![Checks](https://img.shields.io/github/actions/workflow/status/RitOnchain/awesome-free-ai-apis/checks.yml?branch=main&style=flat-square&label=checks&logo=github)](https://github.com/RitOnchain/awesome-free-ai-apis/actions/workflows/checks.yml)
 [![License](https://img.shields.io/badge/license-MIT_%2B_CC_BY_4.0-1F1E1D?style=flat-square)](LICENSE)
@@ -40,18 +40,18 @@
 
 The most complete, **hand-verified** list of AI APIs you can use **for free**, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for **Claude Code**, Cursor, Codex and every major framework.
 
-- 🔑 **89 providers**: 32 permanent free tiers, 29 with renewing credits, 28 one-time trials. **82 need no credit card.**
+- 🔑 **88 providers**: 32 permanent free tiers, 29 with renewing credits, 27 one-time trials. **81 need no credit card.**
 - 🧠 **458 free model routes** (263 distinct models): chat, reasoning, coding, vision, embeddings, speech, image and video
 - 🤖 **10 providers speak the Anthropic API**, so they plug straight into **Claude Code**
 - 📄 **A page for every provider**: what's free, limits, sign-up friction, base URL, every model ID, curl + Python + Claude Code snippets
 - 🔁 **Failover-ready**: the same model free on up to 15 hosts, plus a runnable router that rotates when you hit a 429
-- 🪦 **Honest about change**: 259 logged changes and a graveyard of 26 free tiers that ended
+- 🪦 **Honest about change**: 260 logged changes and a graveyard of 27 free tiers that ended
 - 🚫 **No resellers of closed models.** Nothing here hands out "free GPT/Claude" from a stolen or shared key.
 
 > [!TIP]
 > **Fastest path:** grab a free key from [Google AI Studio](providers/google-ai-studio.md), [Groq](providers/groq.md) or [OpenRouter](providers/openrouter.md) (no card, 2 minutes), then run [`examples/python/basic.py`](examples/python/basic.py). Want zero sign-up? [BlockRun](providers/blockrun.md) and [Kilo AI Gateway](providers/kilo-ai-gateway.md) work with **no account at all**.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude:_build_my_free_AI_stack-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20just%20found%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-free-ai-apis%20%2C%20a%20verified%20list%20of%2089%20free%20AI%20API%20providers.%20Ask%20me%203%20quick%20questions%20one%20at%20a%20time%20%28what%20I%27m%20building%2C%20my%20country%2C%20whether%20I%20can%20add%20a%20card%20or%20verify%20a%20phone%29.%20Then%20pick%20my%20best%203%20free%20providers%20from%20that%20list%20with%20a%20failover%20order%2C%20tell%20me%20exactly%20where%20to%20get%20each%20key%2C%20and%20give%20me%20one%20Python%20file%20that%20calls%20them%20with%20automatic%20fallback%20on%20HTTP%20429.)
+[![Ask Claude](https://img.shields.io/badge/Ask_Claude:_build_my_free_AI_stack-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20just%20found%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-free-ai-apis%20%2C%20a%20verified%20list%20of%2088%20free%20AI%20API%20providers.%20Ask%20me%203%20quick%20questions%20one%20at%20a%20time%20%28what%20I%27m%20building%2C%20my%20country%2C%20whether%20I%20can%20add%20a%20card%20or%20verify%20a%20phone%29.%20Then%20pick%20my%20best%203%20free%20providers%20from%20that%20list%20with%20a%20failover%20order%2C%20tell%20me%20exactly%20where%20to%20get%20each%20key%2C%20and%20give%20me%20one%20Python%20file%20that%20calls%20them%20with%20automatic%20fallback%20on%20HTTP%20429.)
 
 ---
 
@@ -170,7 +170,7 @@ A free allowance that **refills** every day, week or month.
 | [AxForge](providers/axforge.md) | 3M free serverless tokens every 30 days (launch offer; $0 card check) | 120 calls/minute per key for each kind of call; 1 concurrent call on free… | 💳 Card | ✅ | — | 4 |
 
 <details>
-<summary><b>🎁 One-time trial credits (28)</b>: click to expand</summary>
+<summary><b>🎁 One-time trial credits (27)</b>: click to expand</summary>
 
 <br/>
 
@@ -200,7 +200,6 @@ A one-time credit or token grant for new accounts. Good for testing big models; 
 | [Cerebrium](providers/cerebrium.md) | No sign-up credit shown on the pricing page (Hobby plan: free… | Pay-per-second compute | ✉️ Email | — | — | — |
 | [Mixedbread](providers/mixedbread.md) 🆕 | $5 one-time credit on the free Starter plan, no card | Limited on Starter | ✉️ Email | ✅ | — | — |
 | [Replicate](providers/replicate.md) | Limited free runs on select models; Duration: One-time | Varies by model | ✉️ Email | — | — | — |
-| [Upstage](providers/upstage.md) | $10 sign-up credit (announced by Upstage; not shown on the pricing… | Per-second limits by usage tier (see upstage.ai/pricing) | ✉️ Email | ✅ | — | — |
 | [Hyperbolic](providers/hyperbolic.md) | $1 after phone verification (Free Tier); Duration: One-time | 300 requests/minute per API key | 📱 Phone | ✅ | — | 5 |
 | [Volcengine Ark (ByteDance Doubao)](providers/volcengine-ark.md) | Free trial token quota for new accounts (amount not published) | Up to 500 RPM and 1M TPM for the listed models (not guaranteed) | 📱 Phone | ✅ | — | 3 |
 | [Sarvam AI](providers/sarvam-ai.md) | INR 100 free credits on signup; Duration: One-time; credits do not… | Not published | 📱 Phone | ✅ | — | 2 |
@@ -282,7 +281,7 @@ The same model on many hosts = free **failover**. [All 458 free models →](mode
 
 ## 🪦 The graveyard
 
-Free tiers die fast. **26 have ended**, most recently **Hetzner Inference API** (2026-12-08), **Arli AI** (2026-11-28), **Inferaft** (2026-11-26), **IteraCompute** (2026-11-25), **Ollama Cloud** (2026-11-21), **Mistral (La Plateforme)** (2026-11-21). [See them all →](changelog/graveyard.md) · [Full change log (259 entries) →](changelog/free-tier-changes.md)
+Free tiers die fast. **27 have ended**, most recently **Hetzner Inference API** (2026-12-08), **Arli AI** (2026-11-28), **Inferaft** (2026-11-26), **IteraCompute** (2026-11-25), **Ollama Cloud** (2026-11-21), **Mistral (La Plateforme)** (2026-11-21). [See them all →](changelog/graveyard.md) · [Full change log (260 entries) →](changelog/free-tier-changes.md)
 
 ---
 

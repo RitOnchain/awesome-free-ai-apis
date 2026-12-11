@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🎁 One-time trial (28)
+# 🎁 One-time trial (27)
 
 A **one-time** credit or token grant for new accounts. Great for testing a big model; not for production.
 
@@ -31,7 +31,6 @@ A **one-time** credit or token grant for new accounts. Great for testing a big m
 | [Cerebrium](../providers/cerebrium.md) | 🎁 Trial | No sign-up credit shown on the pricing page (Hobby plan: free platform, compute billed… | Pay-per-second compute | ✉️ Email | — | — | — | [Get key](https://www.cerebrium.ai/) |
 | [Mixedbread](../providers/mixedbread.md) 🆕 | 🎁 Trial | $5 one-time credit on the free Starter plan, no card | Limited on Starter | ✉️ Email | ✅ | — | — | [Get key](https://platform.mixedbread.com/) |
 | [Replicate](../providers/replicate.md) | 🎁 Trial | Limited free runs on select models; Duration: One-time | Varies by model | ✉️ Email | — | — | — | [Get key](https://replicate.com/) |
-| [Upstage](../providers/upstage.md) | 🎁 Trial | $10 sign-up credit (announced by Upstage; not shown on the pricing page, verify);… | Per-second limits by usage tier (see upstage.ai/pricing) | ✉️ Email | ✅ | — | — | [Get key](https://console.upstage.ai/) |
 | [Hyperbolic](../providers/hyperbolic.md) | 🎁 Trial | $1 after phone verification (Free Tier); Duration: One-time | 300 requests/minute per API key | 📱 Phone | ✅ | — | 5 | [Get key](https://app.hyperbolic.xyz/) |
 | [Volcengine Ark (ByteDance Doubao)](../providers/volcengine-ark.md) | 🎁 Trial | Free trial token quota for new accounts (amount not published) | Up to 500 RPM and 1M TPM for the listed models (not guaranteed) | 📱 Phone | ✅ | — | 3 | [Get key](https://www.volcengine.com/product/ark) |
 | [Sarvam AI](../providers/sarvam-ai.md) | 🎁 Trial | INR 100 free credits on signup; Duration: One-time; credits do not expire (per… | Not published | 📱 Phone | ✅ | — | 2 | [Get key](https://www.sarvam.ai/api-pricing) |
@@ -169,12 +168,6 @@ Search and retrieval platform (embeddings, reranking, the Toast knowledge model 
 Run open-source models with a single line of code. Thousands of models available, from LLMs to Stable Diffusion, running on scalable GPU infrastructure.
 
 `https://api.replicate.com/v1` · ✉️ Email · [Get key](https://replicate.com/)
-
-### [Upstage](../providers/upstage.md)
-
-Upstage builds the Solar LLM family and document AI (Document Parse, OCR). Its OpenAI-compatible console API serves Solar Pro 4 and Solar Mini 4 (512K context). New accounts have received a $10 sign-up credit; check console.upstage.ai for current terms. Solar Pro 2 and the original Solar Mini reach end of service on October 30, 2026.
-
-`https://api.upstage.ai/v1` · ✉️ Email · [Get key](https://console.upstage.ai/)
 
 ### [Hyperbolic](../providers/hyperbolic.md)
 

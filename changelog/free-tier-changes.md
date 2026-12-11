@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 📜 Free tier changes (259)
+# 📜 Free tier changes (260)
 
 Every free model or provider that was added, removed or changed, newest first.
 
@@ -8,6 +8,7 @@ Every free model or provider that was added, removed or changed, newest first.
 
 | Date | Change | Provider | Models | Details |
 |---|---|---|---|---|
+| 2026-12-11 | 🪦 Free tier ended | Upstage | — | The $10 sign-up welcome credit ended on November 12, 2026 (official Upstage Console changelog); new accounts no longer receive it, and API access now requires prepaid credits or a registered payment… |
 | 2026-12-10 | 🆕 New free provider | AnyAPI | — | Free plan with 100K AnyTokens/day plus zero-priced (free) models. |
 | 2026-12-10 | 🆕 New free provider | NovAI | — | 5 free Chinese models (GLM-4.7-Flash, GLM-4.6V-Flash, CogView-3-Flash, CogVideoX-Flash…), 10 calls/day, 5 RPM, no card. |
 | 2026-12-10 | 🆕 New free provider | Synap | — | Daily free allowance on Qwen3 Coder 30B served on its own GPUs, 10 RPM per key. |
