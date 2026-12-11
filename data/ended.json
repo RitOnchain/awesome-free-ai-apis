@@ -49,6 +49,13 @@
     "website": "https://llm7.io"
   },
   {
+    "name": "Upstage",
+    "ended": "2026-11-12",
+    "details": "The $10 sign-up welcome credit ended on November 12, 2026 (official Upstage Console changelog); new accounts no longer receive it, and API access now requires prepaid credits or a registered payment method.",
+    "description": "Upstage builds the Solar LLM family and document AI (Document Parse, OCR). Its OpenAI-compatible console API served Solar Pro 4 and Solar Mini 4. New accounts received a $10 sign-up credit until it ended on November 12, 2026; after that, API access requires prepaid credits or a registered payment method.",
+    "website": "https://console.upstage.ai/"
+  },
+  {
     "name": "Onomeo",
     "ended": "2026-11-04",
     "details": "Onomeo's model catalog (onomeo.com/models, Nov 4, 2026) lists only paid models and shows the free-chat, free-code and free-vision models as removed. Earned rewards now only apply in its web chat. 15 models moved to 'no longer free'.",

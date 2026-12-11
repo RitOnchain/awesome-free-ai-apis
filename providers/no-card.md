@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🔓 Free AI APIs with no card and no phone (69)
+# 🔓 Free AI APIs with no card and no phone (68)
 
 Email (or Google/GitHub sign-in) is all you need. Providers marked 🔓 need **no account at all**.
 
@@ -76,7 +76,6 @@ Email (or Google/GitHub sign-in) is all you need. Providers marked 🔓 need **n
 | [Cerebrium](../providers/cerebrium.md) | 🎁 Trial | No sign-up credit shown on the pricing page (Hobby plan: free platform, compute billed… | Pay-per-second compute | ✉️ Email | — | — | — | [Get key](https://www.cerebrium.ai/) |
 | [Mixedbread](../providers/mixedbread.md) 🆕 | 🎁 Trial | $5 one-time credit on the free Starter plan, no card | Limited on Starter | ✉️ Email | ✅ | — | — | [Get key](https://platform.mixedbread.com/) |
 | [Replicate](../providers/replicate.md) | 🎁 Trial | Limited free runs on select models; Duration: One-time | Varies by model | ✉️ Email | — | — | — | [Get key](https://replicate.com/) |
-| [Upstage](../providers/upstage.md) | 🎁 Trial | $10 sign-up credit (announced by Upstage; not shown on the pricing page, verify);… | Per-second limits by usage tier (see upstage.ai/pricing) | ✉️ Email | ✅ | — | — | [Get key](https://console.upstage.ai/) |
 
 ---
 

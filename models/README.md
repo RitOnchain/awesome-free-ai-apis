@@ -3,7 +3,7 @@
 
 # 🧠 Every free model (458)
 
-458 free model routes across 89 providers (263 distinct models). Sorted by how many providers offer them free.
+458 free model routes across 88 providers (263 distinct models). Sorted by how many providers offer them free.
 
 **Browse by type:** [💬 Chat & reasoning](#-chat--reasoning) · [👁️ Vision](vision.md) · [🔢 Embeddings & rerank](embeddings.md) · [🎙️ Speech & audio](speech-and-audio.md) · [🎨 Image & video](image-and-video.md) · [🔁 On many providers](multi-provider.md)
 
