@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🇨🇳 China platforms & phone-verified providers (13)
+# 🇨🇳 China platforms & phone-verified providers (14)
 
 These need **phone verification** (often a mainland-China number) or run on China-region platforms. Many of them are generous, but sign-up can be hard from outside China. ModelScope, SiliconFlow (.cn), Zhipu BigModel and Volcengine usually need real-name verification.
 
@@ -18,6 +18,7 @@ These need **phone verification** (often a mainland-China number) or run on Chin
 | [Munito AI](../providers/munito.md) 🆕 | 🔁 Renews | Free tier for new accounts with a verified phone number, when capacity is available | Daily free allowance (amount not published on the pricing page) | 📱 Phone | ✅ | ✅ | 5 | [Get key](https://console.munito.ai/) |
 | [Gonka Broker](../providers/gonka-broker.md) | 🔁 Renews | 3 free models, no card | Network limits (see docs.gonkabroker.com Limits & Quotas) · Monthly free token grant after SMS verification… | 📱 Phone | ✅ | ✅ | 3 | [Get key](https://gonkabroker.com) |
 | [Moark (Gitee AI)](../providers/moark.md) | 🔁 Renews | 3 free models, no card | 100 free calls/day per user (free experience access token) | 📱 Phone | ✅ | ✅ | 3 | [Get key](https://moark.com/docs/FAQ) |
+| [Baidu Qianfan](../providers/baidu-qianfan.md) 🆕 | 🎁 Trial | 1M tokens on each of 17 preset services, 3 months | Per-model limits (60 RPM on most listed models) · 1M tokens per model (17 preset services), 3 months | 📱 Phone | ✅ | ✅ | 8 | [Get key](https://console.bce.baidu.com/iam/#/iam/apikey/list) |
 | [Hyperbolic](../providers/hyperbolic.md) | 🎁 Trial | $1 after phone verification (Free Tier); Duration: One-time | 300 requests/minute per API key | 📱 Phone | ✅ | — | 5 | [Get key](https://app.hyperbolic.xyz/) |
 | [Volcengine Ark (ByteDance Doubao)](../providers/volcengine-ark.md) | 🎁 Trial | Free trial token quota for new accounts (amount not published) | Up to 500 RPM and 1M TPM for the listed models (not guaranteed) | 📱 Phone | ✅ | — | 3 | [Get key](https://www.volcengine.com/product/ark) |
 | [Sarvam AI](../providers/sarvam-ai.md) | 🎁 Trial | INR 100 free credits on signup; Duration: One-time; credits do not expire (per… | Not published | 📱 Phone | ✅ | — | 2 | [Get key](https://www.sarvam.ai/api-pricing) |
@@ -31,4 +32,4 @@ These need **phone verification** (often a mainland-China number) or run on Chin
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

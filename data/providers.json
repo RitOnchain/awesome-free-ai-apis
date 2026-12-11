@@ -2185,5 +2185,29 @@
     "quota": "Credit-based",
     "signup": "Email / account sign-up (no card)",
     "notes": "Australian OpenAI- and Anthropic-compatible gateway for Kimi K3.1 Pro (standard and Highspeed) and Kimi K3, about 10% below list price, with no content logging. New accounts get $0.50 of trial credit."
+  },
+  {
+    "id": "baidu-qianfan",
+    "name": "Baidu Qianfan",
+    "tier": "trial",
+    "website": "https://cloud.baidu.com/product-s/qianfan_home",
+    "key_url": "https://console.bce.baidu.com/iam/#/iam/apikey/list",
+    "base_url": "https://qianfan.baidubce.com/v2",
+    "native_url": "",
+    "anthropic_url": "https://qianfan.baidubce.com/anthropic",
+    "anthropic": true,
+    "free_offer": "1M tokens on each of 17 preset services, 3 months",
+    "rate_limit": "Per-model limits (60 RPM on most listed models)",
+    "quota": "1M tokens per model (17 preset services), 3 months",
+    "signup": "Phone verification and real-name verification required",
+    "card": false,
+    "phone": true,
+    "openai_compatible": true,
+    "extra_setup": "Console and docs are in Chinese. API keys are bound to a V2 app (appid) in the console.",
+    "notes": "Baidu Qianfan is Baidu's model platform, home of the ERNIE family and a host for open-weight models from other labs. First activation automatically grants 1M free tokens on each of 17 preset services for 3 months (online inference only). This entry lists the services whose API IDs are confirmed on Baidu's current model list.",
+    "verification": "Official new-user free quota doc (updated 2026-11-11) lists 17 services at 1M tokens each for 3 months. OpenAI-compatible base URL https://qianfan.baidubce.com/v2 and Anthropic endpoint from official Qianfan docs, checked 2026-12-11. Baidu AI Cloud account registration requires a mobile number, and real-name verification is required to open services (privacy policy and user agreement).",
+    "verified": "2026-12-11",
+    "flags": [],
+    "new": true
   }
 ]
