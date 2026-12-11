@@ -4534,5 +4534,32 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Nova-3",
+    "id": "nova-3",
+    "family": "nova-3",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Flux STT English",
+    "id": "flux-general-en",
+    "family": "flux-general-en",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Aura-2 Thalia",
+    "id": "aura-2-thalia-en",
+    "family": "aura-2",
+    "type": "speech",
+    "context": null,
+    "vision": false
   }
 ]

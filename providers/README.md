@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🔑 All 89 free AI API providers
+# 🔑 All 90 free AI API providers
 
-Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 82 of them need **no credit card**. Last verified **2026-12-10**.
+Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 83 of them need **no credit card**. Last verified **2026-12-11**.
 
 **Jump to:** [🟢 Permanent free tier](#-permanent-free-tier) · [🔁 Renewable credits](#-renewable-credits) · [🎁 One-time trial](#-one-time-trial) · [By category](#by-category)
 
@@ -98,6 +98,7 @@ Every provider in this list gives you **free API access** today: a permanent fre
 | [VLM Run Gateway](../providers/vlm-run-gateway.md) | 🎁 Trial | 100 free credits on sign-up (~$1, at $0.01/credit); Duration: One-time, then pay-as-you-go | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr · Anonymous: 100 requests/day per IP | ✉️ Email | ✅ | — | 5 | [Get key](https://docs.vlm.run/gateway/rate-limits) |
 | [Qwen (Alibaba)](../providers/qwen.md) | 🎁 Trial | ~1M tokens per model, 90 days (Singapore; newer models only since Oct 29, 2026);… | 60 RPM | ✉️ Email | ✅ | — | 4 | [Get key](https://bailian.console.alibabacloud.com/) |
 | [Dahl Inference](../providers/dahl-inference.md) | 🎁 Trial | 100M free tokens (one-time launch promotion) | No daily cap: one-time 100M token promotion | ✉️ Email | ✅ | — | 3 | [Get key](https://inference.dahl.global/) |
+| [Deepgram](../providers/deepgram.md) 🆕 | 🎁 Trial | $200 free credit, no card, never expires | Usage draws down the $200 credit; 150 concurrent streaming connections on pay-as-you-go · $200 one-time credit | ✉️ Email | — | — | 3 | [Get key](https://console.deepgram.com/signup) |
 | [Friendli AI](../providers/friendli-ai.md) | 🎁 Trial | Trial credits at onboarding (amount not published); Duration: One-time | Tier 0: adaptive (60 RPM from Tier 1) | ✉️ Email | ✅ | — | 3 | [Get key](https://friendli.ai/) |
 | [Inception Labs](../providers/inception-labs.md) | 🎁 Trial | 100M tokens; Duration: One-time (new accounts) | 1,000 RPM, 1M input tokens/min, 100K output tokens/min (Free Tier) · No daily cap: one-time 100M token grant | ✉️ Email | ✅ | — | 3 | [Get key](https://www.inceptionlabs.ai/) |
 | [Novita AI](../providers/novita-ai.md) | 🎁 Trial | No automatic sign-up credit; $10 per referral (both sides); Duration: One-time | 60 RPM | ✉️ Email | ✅ | — | 3 | [Get key](https://novita.ai/) |
@@ -131,4 +132,4 @@ Every provider in this list gives you **free API access** today: a permanent fre
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

@@ -1,11 +1,14 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🎙️ Free speech & audio models (9)
+# 🎙️ Free speech & audio models (12)
 
 Transcription (speech-to-text), text-to-speech and audio models.
 
 | Model | Model ID | Type | Context | Provider |
 |---|---|---|---|---|
+| Aura-2 Thalia | `aura-2-thalia-en` | speech | — | [Deepgram](../providers/deepgram.md) 🆕 |
+| Flux STT English | `flux-general-en` | transcription | — | [Deepgram](../providers/deepgram.md) 🆕 |
+| Nova-3 | `nova-3` | transcription | — | [Deepgram](../providers/deepgram.md) 🆕 |
 | nvr-tts-de-de | `nvr-tts-de-de` | speech | — | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | nvr-tts-en-us | `nvr-tts-en-us` | speech | — | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | nvr-tts-es-es | `nvr-tts-es-es` | speech | — | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
@@ -25,4 +28,4 @@ Transcription (speech-to-text), text-to-speech and audio models.
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

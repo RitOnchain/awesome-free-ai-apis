@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🎁 One-time trial (28)
+# 🎁 One-time trial (29)
 
 A **one-time** credit or token grant for new accounts. Great for testing a big model; not for production.
 
@@ -23,6 +23,7 @@ A **one-time** credit or token grant for new accounts. Great for testing a big m
 | [VLM Run Gateway](../providers/vlm-run-gateway.md) | 🎁 Trial | 100 free credits on sign-up (~$1, at $0.01/credit); Duration: One-time, then pay-as-you-go | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr · Anonymous: 100 requests/day per IP | ✉️ Email | ✅ | — | 5 | [Get key](https://docs.vlm.run/gateway/rate-limits) |
 | [Qwen (Alibaba)](../providers/qwen.md) | 🎁 Trial | ~1M tokens per model, 90 days (Singapore; newer models only since Oct 29, 2026);… | 60 RPM | ✉️ Email | ✅ | — | 4 | [Get key](https://bailian.console.alibabacloud.com/) |
 | [Dahl Inference](../providers/dahl-inference.md) | 🎁 Trial | 100M free tokens (one-time launch promotion) | No daily cap: one-time 100M token promotion | ✉️ Email | ✅ | — | 3 | [Get key](https://inference.dahl.global/) |
+| [Deepgram](../providers/deepgram.md) 🆕 | 🎁 Trial | $200 free credit, no card, never expires | Usage draws down the $200 credit; 150 concurrent streaming connections on pay-as-you-go · $200 one-time credit | ✉️ Email | — | — | 3 | [Get key](https://console.deepgram.com/signup) |
 | [Friendli AI](../providers/friendli-ai.md) | 🎁 Trial | Trial credits at onboarding (amount not published); Duration: One-time | Tier 0: adaptive (60 RPM from Tier 1) | ✉️ Email | ✅ | — | 3 | [Get key](https://friendli.ai/) |
 | [Inception Labs](../providers/inception-labs.md) | 🎁 Trial | 100M tokens; Duration: One-time (new accounts) | 1,000 RPM, 1M input tokens/min, 100K output tokens/min (Free Tier) · No daily cap: one-time 100M token grant | ✉️ Email | ✅ | — | 3 | [Get key](https://www.inceptionlabs.ai/) |
 | [Novita AI](../providers/novita-ai.md) | 🎁 Trial | No automatic sign-up credit; $10 per referral (both sides); Duration: One-time | 60 RPM | ✉️ Email | ✅ | — | 3 | [Get key](https://novita.ai/) |
@@ -122,6 +123,12 @@ Dahl Inference is an OpenAI-compatible API that resells capacity from the decent
 
 `https://inference.dahl.global/v1` · ✉️ Email · [Get key](https://inference.dahl.global/)
 
+### [Deepgram](../providers/deepgram.md) 🆕
+
+Deepgram serves its own Nova-3/Flux speech-to-text and Aura-2 text-to-speech models. New accounts get $200 of non-expiring credit with no card; usage is billed per second.
+
+`https://api.deepgram.com/v1` · ✉️ Email · [Get key](https://console.deepgram.com/signup)
+
 ### [Friendli AI](../providers/friendli-ai.md)
 
 FriendliAI serverless Model APIs: an OpenAI-compatible endpoint optimized for latency and throughput. New accounts get trial credits at onboarding (the amount is not published). Current lineup includes GLM-5.3, GLM-5.3 Flash, GLM-5.2, GLM-5.1, Gemma 4 31B and DeepSeek V3.2.
@@ -216,4 +223,4 @@ Tencent Cloud's model marketplace grants new users a one-time trial of 1 million
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
