@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-11",
+    "change": "Models no longer free",
+    "provider": "Qwen (Alibaba)",
+    "models": "Qwen3.7 Max",
+    "details": "Alibaba removed the new-user free quota for Qwen3.7 Max on Nov 19, 2026 (Model Studio model pricing page, updated Dec 11, 2026).",
+    "website": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",

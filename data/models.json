@@ -3276,15 +3276,6 @@
     "vision": false
   },
   {
-    "provider": "qwen",
-    "name": "Qwen3.7 Max",
-    "id": "qwen3.7-max",
-    "family": "qwen3.7-max",
-    "type": "chat",
-    "context": null,
-    "vision": false
-  },
-  {
     "provider": "regolo-ai",
     "name": "GPT-OSS 120B",
     "id": "gpt-oss-120b",

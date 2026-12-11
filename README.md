@@ -12,9 +12,9 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-free-ai-apis)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis/stargazers)
 [![Providers](https://img.shields.io/badge/free_providers-89-D97757?style=flat-square)](providers/README.md)
-[![Models](https://img.shields.io/badge/free_models-458-D97757?style=flat-square)](models/README.md)
+[![Models](https://img.shields.io/badge/free_models-457-D97757?style=flat-square)](models/README.md)
 [![No card](https://img.shields.io/badge/no_credit_card-82-D97757?style=flat-square)](providers/no-card.md)
-[![Verified](https://img.shields.io/badge/last_verified-2026--12--10-1f7a5a?style=flat-square)](changelog/free-tier-changes.md)
+[![Verified](https://img.shields.io/badge/last_verified-2026--12--11-1f7a5a?style=flat-square)](changelog/free-tier-changes.md)
 [![Checks](https://img.shields.io/github/actions/workflow/status/RitOnchain/awesome-free-ai-apis/checks.yml?branch=main&style=flat-square&label=checks&logo=github)](https://github.com/RitOnchain/awesome-free-ai-apis/actions/workflows/checks.yml)
 [![License](https://img.shields.io/badge/license-MIT_%2B_CC_BY_4.0-1F1E1D?style=flat-square)](LICENSE)
 
@@ -41,11 +41,11 @@
 The most complete, **hand-verified** list of AI APIs you can use **for free**, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for **Claude Code**, Cursor, Codex and every major framework.
 
 - 🔑 **89 providers**: 32 permanent free tiers, 29 with renewing credits, 28 one-time trials. **82 need no credit card.**
-- 🧠 **458 free model routes** (263 distinct models): chat, reasoning, coding, vision, embeddings, speech, image and video
+- 🧠 **457 free model routes** (262 distinct models): chat, reasoning, coding, vision, embeddings, speech, image and video
 - 🤖 **10 providers speak the Anthropic API**, so they plug straight into **Claude Code**
 - 📄 **A page for every provider**: what's free, limits, sign-up friction, base URL, every model ID, curl + Python + Claude Code snippets
 - 🔁 **Failover-ready**: the same model free on up to 15 hosts, plus a runnable router that rotates when you hit a 429
-- 🪦 **Honest about change**: 259 logged changes and a graveyard of 26 free tiers that ended
+- 🪦 **Honest about change**: 260 logged changes and a graveyard of 26 free tiers that ended
 - 🚫 **No resellers of closed models.** Nothing here hands out "free GPT/Claude" from a stolen or shared key.
 
 > [!TIP]
@@ -190,11 +190,11 @@ A one-time credit or token grant for new accounts. Good for testing big models; 
 | [Google Vertex AI express mode (Gemini Enterprise Agent Platform)](providers/google-vertex-ai-express-mode.md) | Free-tier quota access, no billing account; Duration: Up to 90 days… | Gemini 2.5 models: 10 RPM; Gemini 3 models: dynamic limits · Free-tier quotas… | ✉️ Email | — | — | 5 |
 | [Jina AI (Embeddings / Reader API)](providers/jina-ai.md) | Free tokens on an auto-generated key (amount not stated on page);… | Free key: 100 RPM, 100K TPM (embeddings); IP limit 10,000 req/60s | ✉️ Email | ✅ | — | 5 |
 | [VLM Run Gateway](providers/vlm-run-gateway.md) | 100 free credits on sign-up (~$1, at $0.01/credit); Duration:… | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr ·… | ✉️ Email | ✅ | — | 5 |
-| [Qwen (Alibaba)](providers/qwen.md) | ~1M tokens per model, 90 days (Singapore; newer models only since… | 60 RPM | ✉️ Email | ✅ | — | 4 |
 | [Dahl Inference](providers/dahl-inference.md) | 100M free tokens (one-time launch promotion) | No daily cap: one-time 100M token promotion | ✉️ Email | ✅ | — | 3 |
 | [Friendli AI](providers/friendli-ai.md) | Trial credits at onboarding (amount not published); Duration: One-time | Tier 0: adaptive (60 RPM from Tier 1) | ✉️ Email | ✅ | — | 3 |
 | [Inception Labs](providers/inception-labs.md) | 100M tokens; Duration: One-time (new accounts) | 1,000 RPM, 1M input tokens/min, 100K output tokens/min (Free Tier) · No daily… | ✉️ Email | ✅ | — | 3 |
 | [Novita AI](providers/novita-ai.md) | No automatic sign-up credit; $10 per referral (both sides);… | 60 RPM | ✉️ Email | ✅ | — | 3 |
+| [Qwen (Alibaba)](providers/qwen.md) | ~1M tokens per model, 90 days (Singapore; newer models only -… | 60 RPM | ✉️ Email | ✅ | — | 3 |
 | [Wallaby](providers/wallaby.md) 🆕 | $0.50 free trial credit, no card | Not published | ✉️ Email | ✅ | ✅ | 2 |
 | [HPC-AI Model APIs](providers/hpc-ai-model-apis.md) | $2 free voucher on signup ($4 with an invite code, per third-party… | Not published | ✉️ Email | ✅ | — | 1 |
 | [Cerebrium](providers/cerebrium.md) | No sign-up credit shown on the pricing page (Hobby plan: free… | Pay-per-second compute | ✉️ Email | — | — | — |
@@ -237,7 +237,7 @@ Every other provider works through a small proxy, and local models work fully of
 
 ## 🧠 The most widely available free models
 
-The same model on many hosts = free **failover**. [All 458 free models →](models/README.md) · [Full multi-provider table →](models/multi-provider.md)
+The same model on many hosts = free **failover**. [All 457 free models →](models/README.md) · [Full multi-provider table →](models/multi-provider.md)
 
 | Model | # free providers | Max context | Vision |
 |---|---|---|---|
@@ -282,7 +282,7 @@ The same model on many hosts = free **failover**. [All 458 free models →](mode
 
 ## 🪦 The graveyard
 
-Free tiers die fast. **26 have ended**, most recently **Hetzner Inference API** (2026-12-08), **Arli AI** (2026-11-28), **Inferaft** (2026-11-26), **IteraCompute** (2026-11-25), **Ollama Cloud** (2026-11-21), **Mistral (La Plateforme)** (2026-11-21). [See them all →](changelog/graveyard.md) · [Full change log (259 entries) →](changelog/free-tier-changes.md)
+Free tiers die fast. **26 have ended**, most recently **Hetzner Inference API** (2026-12-08), **Arli AI** (2026-11-28), **Inferaft** (2026-11-26), **IteraCompute** (2026-11-25), **Ollama Cloud** (2026-11-21), **Mistral (La Plateforme)** (2026-11-21). [See them all →](changelog/graveyard.md) · [Full change log (260 entries) →](changelog/free-tier-changes.md)
 
 ---
 
@@ -320,4 +320,4 @@ Unofficial community project. Not affiliated with or endorsed by Anthropic or an
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
