@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-11",
+    "change": "New free provider",
+    "provider": "Baidu Qianfan",
+    "models": "ERNIE 4.5 Turbo 32K, DeepSeek V3.1, Qwen3 Coder, Qwen3 235B/30B, BGE Large EN/ZH",
+    "details": "1M free tokens on each of 17 preset services for 3 months on first activation (online inference only). Phone and real-name verification required.",
+    "website": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",

@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🧠 Every free model (458)
+# 🧠 Every free model (466)
 
-458 free model routes across 89 providers (263 distinct models). Sorted by how many providers offer them free.
+466 free model routes across 90 providers (270 distinct models). Sorted by how many providers offer them free.
 
 **Browse by type:** [💬 Chat & reasoning](#-chat--reasoning) · [👁️ Vision](vision.md) · [🔢 Embeddings & rerank](embeddings.md) · [🎙️ Speech & audio](speech-and-audio.md) · [🎨 Image & video](image-and-video.md) · [🔁 On many providers](multi-provider.md)
 
@@ -102,6 +102,7 @@
 | **Command R7B (12-2024)** | `command-r7b-12-2024` | 128K | — | [Cohere](../providers/cohere.md) |
 | **Cosmos Reason 2 8B** | `nvidia/cosmos-reason2-8b` | — | — | [NVIDIA NIM](../providers/nvidia-nim.md) |
 | **DeepSeek R1 0528 Qwen3 8B** | `deepseek-ai/DeepSeek-R1-0528-Qwen3-8B` | 131K | — | [SiliconFlow](../providers/siliconflow.md) |
+| **DeepSeek V3.1** | `deepseek-v3.1-250821` | — | — | [Baidu Qianfan](../providers/baidu-qianfan.md) 🆕 |
 | **DeepSeek V4.1 Flash** | `deepseek-v4.1-flash-free` | — | — | [BeatAPI](../providers/beatapi.md) 🆕 |
 | **DeepSeek V4.1 Flash 1017 Abliterated** | `deepseek-v4.1-flash-1017-abliterated` | 1M | — | [UncensoredLabs](../providers/uncensoredlabs.md) |
 | **DeepSeek V4.1 Flash 1017 EXL3 2.5bpw** | `bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw` | 1M | — | [BF16](../providers/bf16.md) |
@@ -113,6 +114,7 @@
 | **Doubao Seed 2.1 Turbo** | `doubao-seed-2-1-turbo-260628` | 256K | — | [Volcengine Ark (ByteDance Doubao)](../providers/volcengine-ark.md) |
 | **Doubao Seed Evolving** | `doubao-seed-evolving` | 1M | — | [Volcengine Ark (ByteDance Doubao)](../providers/volcengine-ark.md) |
 | **ERNIE 4.5 300B A47B** | `PaddlePaddle/ERNIE-4.5-300B-A47B-PT` | — | — | [ModelScope](../providers/modelscope.md) |
+| **ERNIE 4.5 Turbo 32K** | `ernie-4.5-turbo-32k` | 32K | — | [Baidu Qianfan](../providers/baidu-qianfan.md) 🆕 |
 | **EuroLLM 9B** | `@cf/utter-project/eurollm-9b-it` | 32K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
 | **Fine-tuned LLaMA 3.3 70B** | `finetuned-llama-3-70b` | 128K | — | [NLP Cloud](../providers/nlp-cloud.md) |
 | **Ganymede 1.1** | `ganymede-1.1` | — | — | [Merkium](../providers/merkium.md) 🆕 |
@@ -207,8 +209,12 @@
 | **Qwen2.5 Coder 32B Instruct** | `qwen/qwen2.5-coder-32b-instruct:free` | 131K | — | [AnyAPI](../providers/anyapi.md) 🆕 |
 | **Qwen2.5 VL 72B Instruct** | `Qwen2.5-VL-72B-Instruct` | 32K | ✅ | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | **Qwen3 235B A22B Instruct 2507** | `qwen3-235b-a22b-instruct-2507` | 250K | — | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
+| **Qwen3 235B A22B Instruct 2507** | `qwen3-235b-a22b-instruct-2507` | 128K | — | [Baidu Qianfan](../providers/baidu-qianfan.md) 🆕 |
+| **Qwen3 30B A3B Instruct 2507** | `qwen3-30b-a3b-instruct-2507` | 128K | — | [Baidu Qianfan](../providers/baidu-qianfan.md) 🆕 |
 | **Qwen3 4B** | `koboldcpp/Qwen3-4B` | 8K | — | [AI Horde (OpenAI-compatible front)](../providers/ai-horde.md) |
 | **Qwen3 8B** | `Qwen/Qwen3-8B` | 128K | — | [SiliconFlow](../providers/siliconflow.md) |
+| **Qwen3 Coder 30B A3B Instruct** | `qwen3-coder-30b-a3b-instruct` | 128K | — | [Baidu Qianfan](../providers/baidu-qianfan.md) 🆕 |
+| **Qwen3 Coder 480B A35B Instruct** | `qwen3-coder-480b-a35b-instruct` | 128K | — | [Baidu Qianfan](../providers/baidu-qianfan.md) 🆕 |
 | **Qwen3 VL 30B A3B** | `qwen3-vl-30b-a3b` | 33K | ✅ | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | **Qwen3.5 122B A10B** | `Qwen/Qwen3.5-122B-A10B` | — | — | [ModelScope](../providers/modelscope.md) |
 | **Qwen3.5 27B** | `Qwen/Qwen3.5-27B` | — | — | [ModelScope](../providers/modelscope.md) |
@@ -255,4 +261,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
