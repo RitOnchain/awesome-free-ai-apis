@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-11",
+    "change": "New free provider",
+    "provider": "Poolside",
+    "models": "Laguna S 2.1, Laguna XS 2.1, Laguna M.1",
+    "details": "Free developer access via Poolside Platform for its own hosted inference endpoint (limited time; limits not published).",
+    "website": "https://docs.poolside.ai/api/overview"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",
