@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🧠 Every free model (458)
+# 🧠 Every free model (457)
 
-458 free model routes across 89 providers (263 distinct models). Sorted by how many providers offer them free.
+457 free model routes across 89 providers (262 distinct models). Sorted by how many providers offer them free.
 
 **Browse by type:** [💬 Chat & reasoning](#-chat--reasoning) · [👁️ Vision](vision.md) · [🔢 Embeddings & rerank](embeddings.md) · [🎙️ Speech & audio](speech-and-audio.md) · [🎨 Image & video](image-and-video.md) · [🔁 On many providers](multi-provider.md)
 
@@ -215,7 +215,6 @@
 | **Qwen3.5 2B** | `qwen3.5:2b` | 262K | — | [Inpherio](../providers/inpherio.md) |
 | **Qwen3.5 35B A3B** | `Qwen/Qwen3.5-35B-A3B` | — | — | [ModelScope](../providers/modelscope.md) |
 | **Qwen3.7 Flash** | `qwen/qwen3.7-flash:free` | — | — | [BazaarLink](../providers/bazaarlink.md) |
-| **Qwen3.7 Max** | `qwen3.7-max` | — | — | [Qwen (Alibaba)](../providers/qwen.md) |
 | **Qwen3.7 Plus** | `qwen3.7-plus` | — | — | [Qwen (Alibaba)](../providers/qwen.md) |
 | **Qwen3.8 Max** | `qwen3.8-max` | — | — | [Qwen (Alibaba)](../providers/qwen.md) |
 | **Qwen4 35B-A3B** | `qwen/qwen4-35b-a3b-uncensored` | 1M | — | [BF16](../providers/bf16.md) |
@@ -255,4 +254,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
