@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🟢 Permanent free tier (32)
+# 🟢 Permanent free tier (33)
 
 Ongoing free access with rate limits. Quotas reset per minute, day or month and **never run out for good**. Start here.
 
@@ -27,6 +27,7 @@ Ongoing free access with rate limits. Quotas reset per minute, day or month and 
 | [FreeInference](../providers/freeinference.md) | 🟢 Free tier | 3 free models, no card | No published daily cap | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://freeinference.org) |
 | [Logfare](../providers/logfare.md) 🆕 | 🟢 Free tier | Free standard-tier models with fair-use limits | Fair-use limits (figures not published) | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://logfare.ai/register) |
 | [NLP Cloud](../providers/nlp-cloud.md) | 🟢 Free tier | Free plan with limited throughput, no card | Variable, very limited throughput; 2 parallel requests | ✉️ Email | ✅ | — | 3 | [Get key](https://nlpcloud.com/) |
+| [Poolside](../providers/poolside.md) 🆕 | 🟢 Free tier | Free developer access via Poolside Platform (limited time) | Free developer access (amount not published) | ✉️ Email | ✅ | — | 3 | [Get key](https://platform.poolside.ai/) |
 | [Z.AI (GLM)](../providers/z-ai.md) | 🟢 Free tier | 3 free models, no card | ~1 request/second (Flash models) · ~1,000 requests/day (Flash tier) | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://z.ai/) |
 | [Kado](../providers/kado.md) | 🟢 Free tier | 2 free models, no card | 60 requests/min and 5 concurrent requests per end user · 1,000 requests per end user per UTC day (routed to… | ✉️ Email | ✅ | — | 2 | [Get key](https://kado.so/) |
 | [OpenTyphoon (Typhoon API)](../providers/opentyphoon.md) | 🟢 Free tier | 2 free models, no card | 5 requests/second, 200 RPM (text models); 20 RPM for OCR · No daily cap published | ✉️ Email | ✅ | — | 2 | [Get key](https://opentyphoon.ai) |
@@ -150,6 +151,12 @@ Free plan with limited throughput, no card
 
 `https://api.nlpcloud.io/v1` · ✉️ Email · [Get key](https://nlpcloud.com/)
 
+### [Poolside](../providers/poolside.md) 🆕
+
+Poolside trains its own Laguna family of open-weight coding models (Laguna S 2.1, XS 2.1 and M.1) and serves them from its own OpenAI-compatible endpoint. Poolside Platform offers free developer access for a limited time; exact limits are not published.
+
+`https://inference.poolside.ai/v1` · ✉️ Email · [Get key](https://platform.poolside.ai/)
+
 ### [Z.AI (GLM)](../providers/z-ai.md)
 
 Zhipu AI's global platform for the GLM model family. GLM-4.5-Flash and GLM-4.7-Flash are free, rate-limited models with strong coding performance, served through an OpenAI-compatible endpoint. Note: GLM-5.3-Flash is now paid on Z.AI directly ($0.15 in / $0.50 out per 1M tokens), even though some gateways still serve it free.
@@ -244,4 +251,4 @@ Nous Research's official API portal for their open-weight Hermes model family. S
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

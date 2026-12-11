@@ -23,6 +23,7 @@ The same open model is often free on several hosts. Use this page to build **fai
 | **GPT OSS 20B** | chat | 4 | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Pollinations.ai](../providers/pollinations-ai.md) | 131K | — |
 | **Kimi K3** | chat | 4 | [Baseten](../providers/baseten.md), [Fireworks AI](../providers/fireworks-ai.md), [Sail Research](../providers/sail-research.md), [Wallaby](../providers/wallaby.md) 🆕 | 1M | — |
 | **Kimi K3.1 Pro** | chat | 4 | [BF16](../providers/bf16.md), [NVIDIA NIM](../providers/nvidia-nim.md), [UncensoredLabs](../providers/uncensoredlabs.md), [Wallaby](../providers/wallaby.md) 🆕 | 1M | ✅ |
+| **Laguna XS 2.1** | chat | 4 | [BlockRun](../providers/blockrun.md) 🆕, [NVIDIA NIM](../providers/nvidia-nim.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Poolside](../providers/poolside.md) 🆕 | 256K | — |
 | **MiMo V2.6 Flash** | chat | 4 | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AxForge](../providers/axforge.md), [Hyperbolic](../providers/hyperbolic.md), [Token Harbor](../providers/token-harbor.md) | 262K | — |
 | **Nemotron 3.5 Lightning** | chat | 4 | [BazaarLink](../providers/bazaarlink.md), [BlockRun](../providers/blockrun.md) 🆕, [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) | 1M | — |
 | **Nemotron 3.5 Lightning 30B** | chat | 4 | [Fireworks AI](../providers/fireworks-ai.md), [Hanzo AI](../providers/hanzo-ai.md), [NVIDIA NIM](../providers/nvidia-nim.md), [Requesty](../providers/requesty.md) | 1M | — |
@@ -31,7 +32,6 @@ The same open model is often free on several hosts. Use this page to build **fai
 | **DeepSeek V4 Pro 0813** | chat | 3 | [Baseten](../providers/baseten.md), [ModelScope](../providers/modelscope.md), [Sail Research](../providers/sail-research.md) | 1M | — |
 | **GLM-4.6V-Flash** | chat | 3 | [NovAI](../providers/novai.md) 🆕, [Z.AI (GLM)](../providers/z-ai.md), [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) | 128K | ✅ |
 | **Glyph Cluster** | chat | 3 | [BazaarLink](../providers/bazaarlink.md), [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) | 256K | — |
-| **Laguna XS 2.1** | chat | 3 | [BlockRun](../providers/blockrun.md) 🆕, [NVIDIA NIM](../providers/nvidia-nim.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | 131K | — |
 | **MiniMax M3** | chat | 3 | [Fireworks AI](../providers/fireworks-ai.md), [LLM.kiwi](../providers/llm-kiwi.md), [ModelScope](../providers/modelscope.md) | — | — |
 | **Mistral Small 3.2 24B** | chat | 3 | [MegaNova AI](../providers/meganova-ai.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) | 128K | — |
 | **Nemotron 3 Ultra** | chat | 3 | [Baseten](../providers/baseten.md), [Hanzo AI](../providers/hanzo-ai.md), [LLM.kiwi](../providers/llm-kiwi.md) | 262K | — |
@@ -76,4 +76,4 @@ The same open model is often free on several hosts. Use this page to build **fai
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

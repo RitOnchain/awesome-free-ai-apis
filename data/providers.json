@@ -2185,5 +2185,33 @@
     "quota": "Credit-based",
     "signup": "Email / account sign-up (no card)",
     "notes": "Australian OpenAI- and Anthropic-compatible gateway for Kimi K3.1 Pro (standard and Highspeed) and Kimi K3, about 10% below list price, with no content logging. New accounts get $0.50 of trial credit."
+  },
+  {
+    "id": "poolside",
+    "name": "Poolside",
+    "tier": "permanent",
+    "website": "https://poolside.ai/models",
+    "key_url": "https://platform.poolside.ai/",
+    "base_url": "https://inference.poolside.ai/v1",
+    "native_url": "",
+    "anthropic_url": "",
+    "anthropic": false,
+    "free_offer": "Free developer access via Poolside Platform (limited time)",
+    "rate_limit": "Not published",
+    "quota": "Free developer access (amount not published)",
+    "signup": "Poolside Platform sign-in (no card)",
+    "card": false,
+    "phone": false,
+    "openai_compatible": true,
+    "extra_setup": "Free access is via Poolside Platform API keys for the hosted inference endpoint.",
+    "notes": "Poolside trains its own Laguna family of open-weight coding models (Laguna S 2.1, XS 2.1 and M.1) and serves them from its own OpenAI-compatible endpoint. Poolside Platform offers free developer access for a limited time; exact limits are not published.",
+    "verification": "Official docs (checked 2026-12-11): API overview lists hosted base URL https://inference.poolside.ai/v1 and API-key auth via Poolside Platform; quickstart and log-in pages describe Use Poolside Platform for free for fast, free developer access. Supported-models page lists Laguna S 2.1 (1M context), XS 2.1 and M.1 (256K). Rate limits and free quota amounts are not published on the docs pages checked.",
+    "verified": "2026-12-11",
+    "flags": [
+      "limited-time",
+      "amount-unpublished",
+      "models-unconfirmed"
+    ],
+    "new": true
   }
 ]

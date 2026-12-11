@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🧠 Every free model (458)
+# 🧠 Every free model (461)
 
-458 free model routes across 89 providers (263 distinct models). Sorted by how many providers offer them free.
+461 free model routes across 90 providers (265 distinct models). Sorted by how many providers offer them free.
 
 **Browse by type:** [💬 Chat & reasoning](#-chat--reasoning) · [👁️ Vision](vision.md) · [🔢 Embeddings & rerank](embeddings.md) · [🎙️ Speech & audio](speech-and-audio.md) · [🎨 Image & video](image-and-video.md) · [🔁 On many providers](multi-provider.md)
 
@@ -30,6 +30,7 @@
 | **GPT OSS 20B** | `gpt-oss-20b` | 131K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Pollinations.ai](../providers/pollinations-ai.md) |
 | **Kimi K3** | `kimi-k3` | 1M | — | [Baseten](../providers/baseten.md), [Fireworks AI](../providers/fireworks-ai.md), [Sail Research](../providers/sail-research.md), [Wallaby](../providers/wallaby.md) 🆕 |
 | **Kimi K3.1 Pro** | `kimi-k3.1-pro` | 1M | ✅ | [BF16](../providers/bf16.md), [NVIDIA NIM](../providers/nvidia-nim.md), [UncensoredLabs](../providers/uncensoredlabs.md), [Wallaby](../providers/wallaby.md) 🆕 |
+| **Laguna XS 2.1** | `laguna-xs-2.1` | 256K | — | [BlockRun](../providers/blockrun.md) 🆕, [NVIDIA NIM](../providers/nvidia-nim.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Poolside](../providers/poolside.md) 🆕 |
 | **MiMo V2.6 Flash** | `MiMo-V2.6-Flash` | 262K | — | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AxForge](../providers/axforge.md), [Hyperbolic](../providers/hyperbolic.md), [Token Harbor](../providers/token-harbor.md) |
 | **Nemotron 3.5 Lightning** | `nvidia/nemotron-3.5-lightning` | 1M | — | [BazaarLink](../providers/bazaarlink.md), [BlockRun](../providers/blockrun.md) 🆕, [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) |
 | **Nemotron 3.5 Lightning 30B** | `nvidia/nemotron-3.5-lightning-30b-a3b` | 1M | — | [Fireworks AI](../providers/fireworks-ai.md), [Hanzo AI](../providers/hanzo-ai.md), [NVIDIA NIM](../providers/nvidia-nim.md), [Requesty](../providers/requesty.md) |
@@ -38,7 +39,6 @@
 | **DeepSeek V4 Pro 0813** | `deepseek-ai/DeepSeek-V4-Pro-0813` | 1M | — | [Baseten](../providers/baseten.md), [ModelScope](../providers/modelscope.md), [Sail Research](../providers/sail-research.md) |
 | **GLM-4.6V-Flash** | `glm-4.6v-flash` | 128K | ✅ | [NovAI](../providers/novai.md) 🆕, [Z.AI (GLM)](../providers/z-ai.md), [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) |
 | **Glyph Cluster** | `stealth/glyph-cluster` | 256K | — | [BazaarLink](../providers/bazaarlink.md), [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) |
-| **Laguna XS 2.1** | `laguna-xs-2.1` | 131K | — | [BlockRun](../providers/blockrun.md) 🆕, [NVIDIA NIM](../providers/nvidia-nim.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | **MiniMax M3** | `minimax-m3` | — | — | [Fireworks AI](../providers/fireworks-ai.md), [LLM.kiwi](../providers/llm-kiwi.md), [ModelScope](../providers/modelscope.md) |
 | **Mistral Small 3.2 24B** | `Mistral-Small-3.2-24B-Instruct-2506` | 128K | — | [MegaNova AI](../providers/meganova-ai.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | **Nemotron 3 Ultra** | `nemotron-3-ultra` | 262K | — | [Baseten](../providers/baseten.md), [Hanzo AI](../providers/hanzo-ai.md), [LLM.kiwi](../providers/llm-kiwi.md) |
@@ -159,6 +159,8 @@
 | **Kimi K3.1 Pro Abliterated** | `kimi-k3.1-pro-abliterated` | 1M | — | [UncensoredLabs](../providers/uncensoredlabs.md) |
 | **L3 70B Euryale v2.1** | `Sao10K/L3-70B-Euryale-v2.1` | 8K | — | [MegaNova AI](../providers/meganova-ai.md) |
 | **L3.3 MS Nevoria 70B** | `Steelskull/L3.3-MS-Nevoria-70b` | 65K | — | [MegaNova AI](../providers/meganova-ai.md) |
+| **Laguna M.1** | `poolside/laguna-m.1` | 256K | — | [Poolside](../providers/poolside.md) 🆕 |
+| **Laguna S 2.1** | `poolside/laguna-s-2.1` | 1M | — | [Poolside](../providers/poolside.md) 🆕 |
 | **Ling 3.2 Flash** | `inclusionai/ling-3.2-flash:free` | 1.1M | — | [OpenRouter](../providers/openrouter.md) |
 | **Llama 3.1 8B Free** | `free-Llama-3.1-8B-Instruct` | 131K | — | [SimpleLLM](../providers/simplellm.md) |
 | **Llama 3.2 11B Vision** | `@cf/meta/llama-3.2-11b-vision-instruct` | 128K | ✅ | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
@@ -255,4 +257,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

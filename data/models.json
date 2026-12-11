@@ -4534,5 +4534,32 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "poolside",
+    "name": "Laguna S 2.1",
+    "id": "poolside/laguna-s-2.1",
+    "family": "laguna-s-2.1",
+    "type": "chat",
+    "context": 1000000,
+    "vision": false
+  },
+  {
+    "provider": "poolside",
+    "name": "Laguna XS 2.1",
+    "id": "poolside/laguna-xs-2.1",
+    "family": "laguna-xs-2.1",
+    "type": "chat",
+    "context": 256000,
+    "vision": false
+  },
+  {
+    "provider": "poolside",
+    "name": "Laguna M.1",
+    "id": "poolside/laguna-m.1",
+    "family": "laguna-m.1",
+    "type": "chat",
+    "context": 256000,
+    "vision": false
   }
 ]
