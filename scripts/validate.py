@@ -22,7 +22,7 @@ TIERS = {"permanent", "renewable", "trial"}
 URL = re.compile(r"^https?://[^\s]+$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # Closed models must only appear on their owner's own platform (e.g. Gemini on Google).
-CLOSED = re.compile(r"(?i)\b(claude|gpt-[4-9](?!-?oss)|gpt-4o|grok|o[134]-)")
+CLOSED = re.compile(r"(?i)\b(claude|gpt-[4-9](?!-?oss)|gpt-4o|grok|gemini|o[134](?:-|\b))")
 OWNER_OK = {"google-ai-studio", "google-vertex-ai-express-mode", "vercel-ai-gateway"}
 
 ids = set()

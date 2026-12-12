@@ -41,7 +41,7 @@
 The most complete, **hand-verified** list of AI APIs you can use **for free**, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for **Claude Code**, Cursor, Codex and every major framework.
 
 - 🔑 **89 providers**: 32 permanent free tiers, 29 with renewing credits, 28 one-time trials. **82 need no credit card.**
-- 🧠 **458 free model routes** (263 distinct models): chat, reasoning, coding, vision, embeddings, speech, image and video
+- 🧠 **458 free model routes** (263 distinct models, plus 46 local-tool routes in `data/models.json`): chat, reasoning, coding, vision, embeddings, speech, image and video
 - 🤖 **10 providers speak the Anthropic API**, so they plug straight into **Claude Code**
 - 📄 **A page for every provider**: what's free, limits, sign-up friction, base URL, every model ID, curl + Python + Claude Code snippets
 - 🔁 **Failover-ready**: the same model free on up to 15 hosts, plus a runnable router that rotates when you hit a 429
