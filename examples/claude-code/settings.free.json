@@ -1,5 +1,5 @@
 {
-  "$comment": "Copy to ~/.claude/settings.json or .claude/settings.local.json (git-ignored) and paste your free Z.AI key. Other providers: providers/anthropic-compatible.md",
+  "$comment": "Copy to .claude/settings.local.json in your project (git-ignored) and paste your free Z.AI key. Prefer the project file over ~/.claude/settings.json: every prompt and file Claude Code reads is then sent to that provider. Other providers: providers/anthropic-compatible.md",
   "env": {
     "ANTHROPIC_BASE_URL": "https://api.z.ai/api/anthropic",
     "ANTHROPIC_AUTH_TOKEN": "PASTE_YOUR_FREE_KEY",

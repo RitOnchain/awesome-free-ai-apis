@@ -113,6 +113,7 @@ def counts():
         "renewable": sum(p["tier"] == "renewable" for p in PROVIDERS),
         "trial": sum(p["tier"] == "trial" for p in PROVIDERS),
         "models": len(API_MODELS),
+        "local_models": len(LOCAL_MODELS),
         "families": len(fams),
         "nocard": sum(not p["card"] for p in PROVIDERS),
         "anthropic": sum(p["anthropic"] for p in PROVIDERS),
@@ -494,7 +495,7 @@ def readme(out):
     grave = ", ".join(f"**{e['name']}** ({e['ended'][:10]})" for e in ENDED[:6])
     local = " · ".join(f"[{t['name']}]({t['website']})" for t in LOCAL)
     repl = {
-        "{{COUNT_PROVIDERS}}": C["providers"], "{{COUNT_MODELS}}": C["models"], "{{COUNT_FAMILIES}}": C["families"],
+        "{{COUNT_PROVIDERS}}": C["providers"], "{{COUNT_MODELS}}": C["models"], "{{COUNT_LOCAL_MODELS}}": C["local_models"], "{{COUNT_FAMILIES}}": C["families"],
         "{{COUNT_PERMANENT}}": C["permanent"], "{{COUNT_RENEWABLE}}": C["renewable"], "{{COUNT_TRIAL}}": C["trial"],
         "{{COUNT_NOCARD}}": C["nocard"], "{{COUNT_ANTHROPIC}}": C["anthropic"], "{{COUNT_LOCAL}}": C["local"],
         "{{COUNT_ENDED}}": C["ended"], "{{COUNT_CHANGES}}": C["changes"], "{{COUNT_NEW}}": C["new"], "{{VERIFIED}}": VERIFIED, "{{VERIFIED_BADGE}}": VERIFIED.replace("-", "--"),

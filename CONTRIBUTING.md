@@ -42,7 +42,7 @@ A provider is listed when **all** of these are true:
 1. ✅ It gives **API access** (not just a chat website) that is **free**: a permanent free tier, renewing credits, or a one-time trial.
 2. ✅ The free offer is stated on the provider's **own official page** (pricing, docs or terms). Third-party lists don't count as proof.
 3. ✅ It serves **its own models or open-weight models**, or it's the model owner's official free tier (e.g. Gemini in Google AI Studio).
-4. ❌ **No resellers of closed models.** Services that give away "free GPT / Claude / Grok" from shared or reverse-engineered keys are rejected, however popular they are.
+4. ❌ **No resellers of closed models.** Services that give away "free GPT / Claude / Grok" from shared or reverse-engineered keys are rejected, however popular they are. One documented exception: `vercel-ai-gateway` is in `OWNER_OK` in `scripts/validate.py` because its free credit only applies to free-tier eligible models (see its entry in `data/providers.json`), so closed models reached through it are covered by the owners' own free tiers rather than shared keys.
 5. ❌ No services that require crypto deposits, Discord-only keys, or browser-cookie scraping.
 
 ## Provider entry format
