@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 📜 Free tier changes (259)
+# 📜 Free tier changes (260)
 
 Every free model or provider that was added, removed or changed, newest first.
 
@@ -8,6 +8,7 @@ Every free model or provider that was added, removed or changed, newest first.
 
 | Date | Change | Provider | Models | Details |
 |---|---|---|---|---|
+| 2026-12-14 | 🆕 New free provider | aichat.fyi | Qwen 4 35B A3B, DeepSeek V4.1 Flash, Qwen 3.5 9B, Qwen 3 4B Instruct | Keyless OpenAI- and Anthropic-compatible API serving 4 open-weight models via lightweight client-side SHA-256 PoW (no account, card, or deposit). |
 | 2026-12-10 | 🆕 New free provider | AnyAPI | — | Free plan with 100K AnyTokens/day plus zero-priced (free) models. |
 | 2026-12-10 | 🆕 New free provider | NovAI | — | 5 free Chinese models (GLM-4.7-Flash, GLM-4.6V-Flash, CogView-3-Flash, CogVideoX-Flash…), 10 calls/day, 5 RPM, no card. |
 | 2026-12-10 | 🆕 New free provider | Synap | — | Daily free allowance on Qwen3 Coder 30B served on its own GPUs, 10 RPM per key. |
@@ -277,4 +278,4 @@ Every free model or provider that was added, removed or changed, newest first.
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-14 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

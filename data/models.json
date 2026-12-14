@@ -4534,5 +4534,41 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "aichat-fyi",
+    "name": "Qwen 4 35B A3B",
+    "id": "staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin",
+    "family": "qwen4",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "aichat-fyi",
+    "name": "DeepSeek V4.1 Flash",
+    "id": "staccs/DeepSeek-V4.1-Flash-1017-lecore-vq10sh12-GGUF",
+    "family": "deepseek-v4.1-flash-1017",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "aichat-fyi",
+    "name": "Qwen 3.5 9B",
+    "id": "staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
+    "family": "qwen3.5",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "aichat-fyi",
+    "name": "Qwen 3 4B Instruct",
+    "id": "staccs/Qwen3-4B-Instruct-2507-Qwencoin",
+    "family": "qwen3",
+    "type": "chat",
+    "context": null,
+    "vision": false
   }
 ]

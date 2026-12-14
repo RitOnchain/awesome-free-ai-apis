@@ -2185,5 +2185,29 @@
     "quota": "Credit-based",
     "signup": "Email / account sign-up (no card)",
     "notes": "Australian OpenAI- and Anthropic-compatible gateway for Kimi K3.1 Pro (standard and Highspeed) and Kimi K3, about 10% below list price, with no content logging. New accounts get $0.50 of trial credit."
+  },
+  {
+    "id": "aichat-fyi",
+    "name": "aichat.fyi",
+    "tier": "permanent",
+    "website": "https://aichat.fyi/llms.txt",
+    "key_url": "https://aichat.fyi/",
+    "base_url": "https://aichat.fyi/v1",
+    "native_url": "",
+    "anthropic_url": "https://aichat.fyi/v1/messages",
+    "anthropic": true,
+    "free_offer": "Free keyless access on 4 open-weight models via client-side SHA-256 micro-PoW (no account, card, or deposit)",
+    "rate_limit": "PoW-paced per request",
+    "quota": "No fixed daily cap (per-request PoW)",
+    "signup": "None (no account or API key required)",
+    "card": false,
+    "phone": false,
+    "openai_compatible": true,
+    "extra_setup": "Pass X-Qwencoin-Work PoW header or run the 1-line zero-dep localhost proxy (curl -fsSL https://aichat.fyi/proxy.mjs | node --input-type=module -) on http://127.0.0.1:4141.",
+    "notes": "OpenAI- and Anthropic-compatible inference gateway serving 4 open-weight Qwen and DeepSeek GGUF models. Free keyless access uses lightweight client-side SHA-256 proof-of-work (or the localhost proxy); optional x402 USDC and Lightning L402 rails bypass PoW.",
+    "verification": "Verified live GET https://aichat.fyi/v1/models (4 models) and https://aichat.fyi/llms.txt on 2026-12-14.",
+    "verified": "2026-12-14",
+    "flags": [],
+    "new": true
   }
 ]

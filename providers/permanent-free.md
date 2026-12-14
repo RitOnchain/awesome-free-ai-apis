@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🟢 Permanent free tier (32)
+# 🟢 Permanent free tier (33)
 
 Ongoing free access with rate limits. Quotas reset per minute, day or month and **never run out for good**. Start here.
 
@@ -21,6 +21,7 @@ Ongoing free access with rate limits. Quotas reset per minute, day or month and 
 | [NovAI](../providers/novai.md) 🆕 | 🟢 Free tier | 5 free models (text, vision, image, video) with a daily call cap | 5 requests/minute · 10 free-model calls/day (5 free video generations/day), reset 00:00 UTC+8 | ✉️ Email | ✅ | — | 5 | [Get key](https://aiapi-pro.com/register) |
 | [Pollinations.ai](../providers/pollinations-ai.md) | 🟢 Free tier | 5 free models, no card | API key required (anonymous access removed); no card · Free usage paid from Quest Pollen earned in the… | ✉️ Email | ✅ | — | 5 | [Get key](https://pollinations.ai) |
 | [AI Horde (OpenAI-compatible front)](../providers/ai-horde.md) | 🟢 Free tier | 4 free models, no card | Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority · No… | ✉️ Email | ✅ | — | 4 | [Get key](https://aihorde.net) |
+| [aichat.fyi](../providers/aichat-fyi.md) 🆕 | 🟢 Free tier | Free keyless access on 4 open-weight models via client-side SHA-256 micro-PoW (no… | PoW-paced per request · No fixed daily cap (per-request PoW) | 🔓 No account | ✅ | ✅ | 4 | [Get key](https://aichat.fyi/) |
 | [SEA-LION API](../providers/sea-lion-api.md) | 🟢 Free tier | 4 free models, no card | 10 requests/minute per user (increase on request: sealion@aisingapore.org) | ✉️ Email | ✅ | — | 4 | [Get key](https://docs.sea-lion.ai/guides/inferencing/api) |
 | [Agnes AI](../providers/agnes-ai.md) | 🟢 Free tier | 3 free models, no card | About 30 RPM per account (video 2 RPM), per third-party listings | ✉️ Email | ✅ | — | 3 | [Get key](https://agnes-ai.com) |
 | [Aion Labs](../providers/aion-labs.md) | 🟢 Free tier | 3 free models, no card | Daily free credit allowance (amount not published by Aion Labs) | ✉️ Email | ✅ | — | 3 | [Get key](https://www.aionlabs.ai/pricing/) |
@@ -113,6 +114,12 @@ Open-source generative AI platform for text, image and audio. Anonymous access w
 A free, open-source, crowdsourced inference network where volunteers run the models. The oai.aihorde.net front puts an OpenAI-compatible chat completions API on top of the Horde's text workers. Requests without a key use the anonymous key 0000000000, at the lowest queue priority.
 
 `https://oai.aihorde.net/v1` · ✉️ Email · [Get key](https://aihorde.net)
+
+### [aichat.fyi](../providers/aichat-fyi.md) 🆕
+
+OpenAI- and Anthropic-compatible inference gateway serving 4 open-weight Qwen and DeepSeek GGUF models. Free keyless access uses lightweight client-side SHA-256 proof-of-work (or the localhost proxy); optional x402 USDC and Lightning L402 rails bypass PoW.
+
+`https://aichat.fyi/v1` · 🔓 No account · [Get key](https://aichat.fyi/)
 
 ### [SEA-LION API](../providers/sea-lion-api.md)
 
@@ -244,4 +251,4 @@ Nous Research's official API portal for their open-weight Hermes model family. S
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-14 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
