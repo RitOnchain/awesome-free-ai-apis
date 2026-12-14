@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-14",
+    "change": "New free provider",
+    "provider": "aichat.fyi",
+    "models": "Qwen 4 35B A3B, DeepSeek V4.1 Flash, Qwen 3.5 9B, Qwen 3 4B Instruct",
+    "details": "Keyless OpenAI- and Anthropic-compatible API serving 4 open-weight models via lightweight client-side SHA-256 PoW (no account, card, or deposit).",
+    "website": "https://aichat.fyi/llms.txt"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",

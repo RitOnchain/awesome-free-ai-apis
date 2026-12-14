@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🔑 All 89 free AI API providers
+# 🔑 All 90 free AI API providers
 
-Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 82 of them need **no credit card**. Last verified **2026-12-10**.
+Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 83 of them need **no credit card**. Last verified **2026-12-14**.
 
 **Jump to:** [🟢 Permanent free tier](#-permanent-free-tier) · [🔁 Renewable credits](#-renewable-credits) · [🎁 One-time trial](#-one-time-trial) · [By category](#by-category)
 
@@ -25,6 +25,7 @@ Every provider in this list gives you **free API access** today: a permanent fre
 | [NovAI](../providers/novai.md) 🆕 | 🟢 Free tier | 5 free models (text, vision, image, video) with a daily call cap | 5 requests/minute · 10 free-model calls/day (5 free video generations/day), reset 00:00 UTC+8 | ✉️ Email | ✅ | — | 5 | [Get key](https://aiapi-pro.com/register) |
 | [Pollinations.ai](../providers/pollinations-ai.md) | 🟢 Free tier | 5 free models, no card | API key required (anonymous access removed); no card · Free usage paid from Quest Pollen earned in the… | ✉️ Email | ✅ | — | 5 | [Get key](https://pollinations.ai) |
 | [AI Horde (OpenAI-compatible front)](../providers/ai-horde.md) | 🟢 Free tier | 4 free models, no card | Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority · No… | ✉️ Email | ✅ | — | 4 | [Get key](https://aihorde.net) |
+| [aichat.fyi](../providers/aichat-fyi.md) 🆕 | 🟢 Free tier | Free keyless access on 4 open-weight models via client-side SHA-256 micro-PoW (no… | PoW-paced per request · No fixed daily cap (per-request PoW) | 🔓 No account | ✅ | ✅ | 4 | [Get key](https://aichat.fyi/) |
 | [SEA-LION API](../providers/sea-lion-api.md) | 🟢 Free tier | 4 free models, no card | 10 requests/minute per user (increase on request: sealion@aisingapore.org) | ✉️ Email | ✅ | — | 4 | [Get key](https://docs.sea-lion.ai/guides/inferencing/api) |
 | [Agnes AI](../providers/agnes-ai.md) | 🟢 Free tier | 3 free models, no card | About 30 RPM per account (video 2 RPM), per third-party listings | ✉️ Email | ✅ | — | 3 | [Get key](https://agnes-ai.com) |
 | [Aion Labs](../providers/aion-labs.md) | 🟢 Free tier | 3 free models, no card | Daily free credit allowance (amount not published by Aion Labs) | ✉️ Email | ✅ | — | 3 | [Get key](https://www.aionlabs.ai/pricing/) |
@@ -131,4 +132,4 @@ Every provider in this list gives you **free API access** today: a permanent fre
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-14 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
