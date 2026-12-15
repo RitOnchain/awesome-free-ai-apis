@@ -157,6 +157,7 @@ The same model on many hosts = free **failover**. [All {{COUNT_MODELS}} free mod
 | [🔒 Privacy & commercial use](guides/privacy-and-commercial-use.md) | Who logs your prompts, who trains on them, what you can ship |
 | [❓ FAQ](guides/faq.md) | Is it really free? Why did my key stop working? And more |
 | [🧪 Examples](examples/README.md) | Runnable Python, Node and curl, including an automatic failover client |
+| [llmfreecredit.com](https://llmfreecredit.com) | Verified directory of 60 free AI API credit offers: 35 daily-claimable (~$378/mo), 32 no credit card, re-verified daily against official vendor pages, EN/ZH |
 
 ---
 
