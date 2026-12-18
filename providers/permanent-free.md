@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🟢 Permanent free tier (32)
+# 🟢 Permanent free tier (33)
 
 Ongoing free access with rate limits. Quotas reset per minute, day or month and **never run out for good**. Start here.
 
@@ -31,6 +31,7 @@ Ongoing free access with rate limits. Quotas reset per minute, day or month and 
 | [Kado](../providers/kado.md) | 🟢 Free tier | 2 free models, no card | 60 requests/min and 5 concurrent requests per end user · 1,000 requests per end user per UTC day (routed to… | ✉️ Email | ✅ | — | 2 | [Get key](https://kado.so/) |
 | [OpenTyphoon (Typhoon API)](../providers/opentyphoon.md) | 🟢 Free tier | 2 free models, no card | 5 requests/second, 200 RPM (text models); 20 RPM for OCR · No daily cap published | ✉️ Email | ✅ | — | 2 | [Get key](https://opentyphoon.ai) |
 | [Plugsky](../providers/plugsky.md) | 🟢 Free tier | 2 free models, no card | 30 RPM · 500 requests/day (about 100/day for accounts created from 2 Nov 2026) | ✉️ Email | ✅ | — | 2 | [Get key](https://plugsky.com/) |
+| [Freepi](../providers/freepi.md) 🆕 | 🟢 Free tier | Free ad- and training-supported DeepSeek V4.1 Flash API (OpenAI Chat, Responses, and… | 1 concurrent request per user; up to 120 requests/minute · Daily free allowance (resets at UTC midnight) | ✉️ Email | ✅ | ✅ | 1 | [Get key](https://freepi.ai/dashboard/api) |
 | [KRAFTON Raon](../providers/krafton-raon.md) 🆕 | 🟢 Free tier | Raon-1 mini API is free for a limited time | Not published | ✉️ Email | ✅ | — | 1 | [Get key](https://raon-console.krafton.ai/) |
 | [Mixlayer](../providers/mixlayer.md) | 🟢 Free tier | 1 free model, no card | Per-organization, per-model RPM/TPM (values shown in console only) | ✉️ Email | ✅ | — | 1 | [Get key](https://docs.mixlayer.com/credits-and-limits) |
 | [Routeway](../providers/routeway.md) | 🟢 Free tier | 1 free model, no card | 5 RPM on :free models · 200 requests/day | ✉️ Email | ✅ | — | 1 | [Get key](https://routeway.ai/) |
@@ -174,6 +175,12 @@ Typhoon is a family of Thai-English language models from SCB 10X. Its OpenAI-com
 
 `https://api.plugsky.com/v1` · ✉️ Email · [Get key](https://plugsky.com/)
 
+### [Freepi](../providers/freepi.md) 🆕
+
+Freepi provides a free, ad- and training-supported coding inference API serving DeepSeek V4.1 Flash with OpenAI Chat Completions (/v1/chat/completions), OpenAI Responses (/v1/responses), and Anthropic Messages (/v1/messages) endpoints, so it works directly with Claude Code, Codex CLI, OpenCode, Pi, and standard SDKs without a proxy. No credit card is required. Free sessions may be stored, used…
+
+`https://inference.freepi.ai/v1` · ✉️ Email · [Get key](https://freepi.ai/dashboard/api)
+
 ### [KRAFTON Raon](../providers/krafton-raon.md) 🆕
 
 KRAFTON's 30B open-weight (Apache 2.0) Korean/English model Raon-1 mini. The official site says the API service is free for a limited time. Base URL and model ID are shown in the Raon console.
@@ -244,4 +251,4 @@ Nous Research's official API portal for their open-weight Hermes model family. S
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-18 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

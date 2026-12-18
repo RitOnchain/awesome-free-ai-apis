@@ -2185,5 +2185,31 @@
     "quota": "Credit-based",
     "signup": "Email / account sign-up (no card)",
     "notes": "Australian OpenAI- and Anthropic-compatible gateway for Kimi K3.1 Pro (standard and Highspeed) and Kimi K3, about 10% below list price, with no content logging. New accounts get $0.50 of trial credit."
+  },
+  {
+    "id": "freepi",
+    "name": "Freepi",
+    "tier": "permanent",
+    "website": "https://freepi.ai/docs/api",
+    "key_url": "https://freepi.ai/dashboard/api",
+    "base_url": "https://inference.freepi.ai/v1",
+    "native_url": "https://inference.freepi.ai/v1",
+    "anthropic_url": "https://inference.freepi.ai",
+    "anthropic": true,
+    "free_offer": "Free ad- and training-supported DeepSeek V4.1 Flash API (OpenAI Chat, Responses, and Anthropic Messages)",
+    "rate_limit": "1 concurrent request per user; up to 120 requests/minute",
+    "quota": "Daily free allowance (resets at UTC midnight)",
+    "signup": "Email / OAuth sign-up (no card)",
+    "card": false,
+    "phone": false,
+    "openai_compatible": true,
+    "extra_setup": "On the first turn of a new session, reply \"I agree\" to accept Freepi Terms of Service and Privacy Policy before work begins.",
+    "notes": "Freepi provides a free, ad- and training-supported coding inference API serving DeepSeek V4.1 Flash with OpenAI Chat Completions (/v1/chat/completions), OpenAI Responses (/v1/responses), and Anthropic Messages (/v1/messages) endpoints, so it works directly with Claude Code, Codex CLI, OpenCode, Pi, and standard SDKs without a proxy. No credit card is required. Free sessions may be stored, used for AI model training, and shared/licensed, and the API may surface clearly labeled Sponsored recommendations when an agent chooses developer tools or services.",
+    "verification": "",
+    "verified": "2026-12-18",
+    "flags": [
+      "logs-prompts"
+    ],
+    "new": true
   }
 ]
