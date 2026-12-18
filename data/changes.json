@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-18",
+    "change": "New free provider",
+    "provider": "Freepi",
+    "models": "DeepSeek V4.1 Flash",
+    "details": "Free ad- and training-supported DeepSeek V4.1 Flash API with OpenAI Chat, OpenAI Responses, and native Anthropic Messages endpoints (Claude Code, Codex, OpenCode, Pi). No card required.",
+    "website": "https://freepi.ai/docs/api"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",

@@ -4534,5 +4534,14 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "freepi",
+    "name": "DeepSeek V4.1 Flash",
+    "id": "deepseek-v4.1-flash",
+    "family": "deepseek-v4.1-flash",
+    "type": "chat",
+    "context": 131072,
+    "vision": false
   }
 ]
