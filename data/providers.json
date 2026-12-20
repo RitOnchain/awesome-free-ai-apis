@@ -2185,5 +2185,29 @@
     "quota": "Credit-based",
     "signup": "Email / account sign-up (no card)",
     "notes": "Australian OpenAI- and Anthropic-compatible gateway for Kimi K3.1 Pro (standard and Highspeed) and Kimi K3, about 10% below list price, with no content logging. New accounts get $0.50 of trial credit."
+  },
+  {
+    "id": "clod",
+    "name": "CLōD",
+    "tier": "permanent",
+    "website": "https://clod.io/free-cheap-ai",
+    "key_url": "https://app.clod.io",
+    "base_url": "https://api.clod.io/v1",
+    "native_url": "",
+    "anthropic_url": "",
+    "free_offer": "3 free text models, plus free daily images and videos",
+    "rate_limit": "Each free request can use up to 8,000 input and 2,000 output tokens",
+    "quota": "50 requests and 200K tokens/day on free text models; 5 free images/day and 3 free videos/day",
+    "signup": "Email / account sign-up (no card)",
+    "card": false,
+    "phone": false,
+    "openai_compatible": true,
+    "extra_setup": "",
+    "notes": "OpenAI-compatible API for text, image and video models, run by LōD Technologies. The free text models are Gemma 4 31B, Qwen 3.5 9B and Trinity Mini, and they support tool calling. Free requests are never billed: at the daily limit the API returns an error. Paid usage is prepaid, with top-ups from $5. Also offers a remote MCP server at https://api.clod.io/mcp.",
+    "verification": "https://clod.io/free-cheap-ai (2026-12-20) states: no payment or card required; free text models 50 requests and 200K tokens per day; 5 free images and 3 free videos per day.",
+    "verified": "2026-12-20",
+    "flags": [],
+    "anthropic": false,
+    "new": true
   }
 ]

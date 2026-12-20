@@ -4534,5 +4534,32 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "clod",
+    "name": "Gemma 4 31B",
+    "id": "clod/gemma-4-31b-it",
+    "family": "gemma-4",
+    "type": "chat",
+    "context": 256000,
+    "vision": true
+  },
+  {
+    "provider": "clod",
+    "name": "Qwen 3.5 9B",
+    "id": "clod/qwen3p5-9b",
+    "family": "qwen-3.5",
+    "type": "chat",
+    "context": 262144,
+    "vision": true
+  },
+  {
+    "provider": "clod",
+    "name": "Trinity Mini",
+    "id": "clod/trinity-mini",
+    "family": "trinity",
+    "type": "chat",
+    "context": 128000,
+    "vision": false
   }
 ]

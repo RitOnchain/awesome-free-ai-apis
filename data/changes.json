@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-20",
+    "change": "New free provider",
+    "provider": "CLōD",
+    "models": "",
+    "details": "3 free text models (Gemma 4 31B, Qwen 3.5 9B, Trinity Mini) with 50 requests and 200K tokens/day, no card; 5 free images and 3 free videos/day.",
+    "website": "https://clod.io/free-cheap-ai"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",

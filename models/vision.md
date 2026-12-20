@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 👁️ Free vision models (49)
+# 👁️ Free vision models (51)
 
 Chat models that accept **images** as input.
 
@@ -23,6 +23,7 @@ Chat models that accept **images** as input.
 | Gemini 4 Hydrogen | `gemini-4-hydrogen` | chat | — | [Google AI Studio](../providers/google-ai-studio.md) |
 | Gemma 3 12B IT | `google/gemma-3-12b-it` | chat | 128K | [NVIDIA NIM](../providers/nvidia-nim.md) |
 | Gemma 3 27B IT | `gemma-3-27b-it` | chat | 40K | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
+| Gemma 4 31B | `clod/gemma-4-31b-it` | chat | 256K | [CLōD](../providers/clod.md) 🆕 |
 | GLM-4.1V-Thinking-Flash | `glm-4.1v-thinking-flash` | chat | 128K | [NovAI](../providers/novai.md) 🆕 |
 | GLM-4.1V-Thinking-Flash | `glm-4.1v-thinking-flash` | chat | 64K | [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) |
 | GLM-4.6V-Flash | `glm-4.6v-flash` | chat | — | [NovAI](../providers/novai.md) 🆕 |
@@ -51,6 +52,7 @@ Chat models that accept **images** as input.
 | Nemotron 3.5 Super VL | `nvidia/nemotron-3.5-super-vl:free` | chat | 1M | [OpenRouter](../providers/openrouter.md) |
 | Nemotron 3.5 Super VL (free) | `nvidia/nemotron-3.5-super-vl-free` | chat | 1M | [LLMTR](../providers/llmtr.md) |
 | Pixtral 12B | `pixtral-12b-2409` | chat | 128K | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
+| Qwen 3.5 9B | `clod/qwen3p5-9b` | chat | 262K | [CLōD](../providers/clod.md) 🆕 |
 | Qwen2.5 VL 72B Instruct | `Qwen2.5-VL-72B-Instruct` | chat | 32K | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | Qwen3 VL 30B A3B | `qwen3-vl-30b-a3b` | chat | 33K | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | Step 5 Preview | `stepfun/step-5-preview` | chat | 1M | [BlockRun](../providers/blockrun.md) 🆕 |
@@ -65,4 +67,4 @@ Chat models that accept **images** as input.
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-20 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

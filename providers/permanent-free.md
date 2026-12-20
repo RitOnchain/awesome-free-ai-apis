@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🟢 Permanent free tier (32)
+# 🟢 Permanent free tier (33)
 
 Ongoing free access with rate limits. Quotas reset per minute, day or month and **never run out for good**. Start here.
 
@@ -24,6 +24,7 @@ Ongoing free access with rate limits. Quotas reset per minute, day or month and 
 | [SEA-LION API](../providers/sea-lion-api.md) | 🟢 Free tier | 4 free models, no card | 10 requests/minute per user (increase on request: sealion@aisingapore.org) | ✉️ Email | ✅ | — | 4 | [Get key](https://docs.sea-lion.ai/guides/inferencing/api) |
 | [Agnes AI](../providers/agnes-ai.md) | 🟢 Free tier | 3 free models, no card | About 30 RPM per account (video 2 RPM), per third-party listings | ✉️ Email | ✅ | — | 3 | [Get key](https://agnes-ai.com) |
 | [Aion Labs](../providers/aion-labs.md) | 🟢 Free tier | 3 free models, no card | Daily free credit allowance (amount not published by Aion Labs) | ✉️ Email | ✅ | — | 3 | [Get key](https://www.aionlabs.ai/pricing/) |
+| [CLōD](../providers/clod.md) 🆕 | 🟢 Free tier | 3 free text models, plus free daily images and videos | Each free request can use up to 8,000 input and 2,000 output tokens · 50 requests and 200K tokens/day on… | ✉️ Email | ✅ | — | 3 | [Get key](https://app.clod.io) |
 | [FreeInference](../providers/freeinference.md) | 🟢 Free tier | 3 free models, no card | No published daily cap | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://freeinference.org) |
 | [Logfare](../providers/logfare.md) 🆕 | 🟢 Free tier | Free standard-tier models with fair-use limits | Fair-use limits (figures not published) | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://logfare.ai/register) |
 | [NLP Cloud](../providers/nlp-cloud.md) | 🟢 Free tier | Free plan with limited throughput, no card | Variable, very limited throughput; 2 parallel requests | ✉️ Email | ✅ | — | 3 | [Get key](https://nlpcloud.com/) |
@@ -131,6 +132,12 @@ Agnes AI serves its own text, image and video models behind an OpenAI-compatible
 Aion Labs offers its own Aion models through an OpenAI-compatible API and a browser chat. The $0 Free tier gives a daily credit allowance to try agent jobs, the API and chat, with no credit card. Aion Labs does not publish the exact daily amount (third-party sites report about 15 RPM and 20K tokens/day), so verify before relying on it.
 
 `https://api.aionlabs.ai/v1` · ✉️ Email · [Get key](https://www.aionlabs.ai/pricing/)
+
+### [CLōD](../providers/clod.md) 🆕
+
+OpenAI-compatible API for text, image and video models, run by LōD Technologies. The free text models are Gemma 4 31B, Qwen 3.5 9B and Trinity Mini, and they support tool calling. Free requests are never billed: at the daily limit the API returns an error. Paid usage is prepaid, with top-ups from $5. Also offers a remote MCP server at https://api.clod.io/mcp.
+
+`https://api.clod.io/v1` · ✉️ Email · [Get key](https://app.clod.io)
 
 ### [FreeInference](../providers/freeinference.md)
 
@@ -244,4 +251,4 @@ Nous Research's official API portal for their open-weight Hermes model family. S
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-20 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
