@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🧠 Every free model (458)
+# 🧠 Every free model (461)
 
-458 free model routes across 89 providers (263 distinct models). Sorted by how many providers offer them free.
+461 free model routes across 90 providers (266 distinct models). Sorted by how many providers offer them free.
 
 **Browse by type:** [💬 Chat & reasoning](#-chat--reasoning) · [👁️ Vision](vision.md) · [🔢 Embeddings & rerank](embeddings.md) · [🎙️ Speech & audio](speech-and-audio.md) · [🎨 Image & video](image-and-video.md) · [🔁 On many providers](multi-provider.md)
 
@@ -128,6 +128,7 @@
 | **Gemma 3 27B IT** | `gemma-3-27b-it` | 40K | ✅ | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | **Gemma 3n 4B** | `google/gemma-3n-4b:free` | 33K | — | [AnyAPI](../providers/anyapi.md) 🆕 |
 | **Gemma 4 12B** | `google/gemma-4-12b` | 32K | — | [Munito AI](../providers/munito.md) 🆕 |
+| **Gemma 4 31B** | `clod/gemma-4-31b-it` | 256K | ✅ | [CLōD](../providers/clod.md) 🆕 |
 | **Gemma E4B Free** | `free-gemma-4-E4B` | 50K | — | [SimpleLLM](../providers/simplellm.md) |
 | **Gemma SEA-LION v4 27B** | `@cf/aisingapore/gemma-sea-lion-v4-27b-it` | 128K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
 | **GLM-4 9B 0414** | `THUDM/GLM-4-9B-0414` | 32K | — | [SiliconFlow](../providers/siliconflow.md) |
@@ -200,6 +201,7 @@
 | **Pluto 1.1 Pro** | `pluto-1.1-pro` | — | — | [Merkium](../providers/merkium.md) 🆕 |
 | **Pluto 1.2 Flash** | `pluto-1.2-flash` | — | — | [Merkium](../providers/merkium.md) 🆕 |
 | **Pluto 1.2 Pro** | `pluto-1.2-pro` | — | — | [Merkium](../providers/merkium.md) 🆕 |
+| **Qwen 3.5 9B** | `clod/qwen3p5-9b` | 262K | ✅ | [CLōD](../providers/clod.md) 🆕 |
 | **Qwen 3.8 27B** | `qwen-3.8-27b` | 128K | — | [Cerebras](../providers/cerebras.md) |
 | **Qwen SEA-LION v4.5 27B Instruct** | `aisingapore/Qwen-SEA-LION-v4.5-27B-IT` | 262K | — | [SEA-LION API](../providers/sea-lion-api.md) |
 | **Qwen2.5 7B Instruct** | `Qwen/Qwen2.5-7B-Instruct` | — | — | [SiliconFlow](../providers/siliconflow.md) |
@@ -238,6 +240,7 @@
 | **Tencent Hy3** | `tencent/hy3-free` | 256K | — | [OrcaRouter](../providers/orcarouter.md) |
 | **Tencent Hy4 preview** | `tencent/hy4-preview-free` | 1M | — | [OrcaRouter](../providers/orcarouter.md) |
 | **TH-Rudder** | `th-rudder` | — | — | [Token Harbor](../providers/token-harbor.md) |
+| **Trinity Mini** | `clod/trinity-mini` | 128K | — | [CLōD](../providers/clod.md) 🆕 |
 | **Typhoon 2.5 30B A3B Instruct** | `typhoon-v2.5-30b-a3b-instruct` | — | — | [OpenTyphoon (Typhoon API)](../providers/opentyphoon.md) |
 | **Upstage Solar Mini 4** | `upstage/solar-mini4:free` | 524K | — | [Nous Portal](../providers/nous-portal.md) |
 | **Voxtral Small 24B** | `voxtral-small-24b-2507` | 32K | — | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
@@ -255,4 +258,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-20 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
