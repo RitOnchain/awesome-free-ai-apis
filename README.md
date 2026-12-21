@@ -11,10 +11,10 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-free-ai-apis)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis/stargazers)
-[![Providers](https://img.shields.io/badge/free_providers-89-D97757?style=flat-square)](providers/README.md)
-[![Models](https://img.shields.io/badge/free_models-458-D97757?style=flat-square)](models/README.md)
-[![No card](https://img.shields.io/badge/no_credit_card-82-D97757?style=flat-square)](providers/no-card.md)
-[![Verified](https://img.shields.io/badge/last_verified-2026--12--10-1f7a5a?style=flat-square)](changelog/free-tier-changes.md)
+[![Providers](https://img.shields.io/badge/free_providers-90-D97757?style=flat-square)](providers/README.md)
+[![Models](https://img.shields.io/badge/free_models-460-D97757?style=flat-square)](models/README.md)
+[![No card](https://img.shields.io/badge/no_credit_card-83-D97757?style=flat-square)](providers/no-card.md)
+[![Verified](https://img.shields.io/badge/last_verified-2026--12--21-1f7a5a?style=flat-square)](changelog/free-tier-changes.md)
 [![Checks](https://img.shields.io/github/actions/workflow/status/RitOnchain/awesome-free-ai-apis/checks.yml?branch=main&style=flat-square&label=checks&logo=github)](https://github.com/RitOnchain/awesome-free-ai-apis/actions/workflows/checks.yml)
 [![License](https://img.shields.io/badge/license-MIT_%2B_CC_BY_4.0-1F1E1D?style=flat-square)](LICENSE)
 
@@ -40,9 +40,9 @@
 
 The most complete, **hand-verified** list of AI APIs you can use **for free**, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for **Claude Code**, Cursor, Codex and every major framework.
 
-- 🔑 **89 providers**: 32 permanent free tiers, 29 with renewing credits, 28 one-time trials. **82 need no credit card.**
-- 🧠 **458 free model routes** (263 distinct models): chat, reasoning, coding, vision, embeddings, speech, image and video
-- 🤖 **10 providers speak the Anthropic API**, so they plug straight into **Claude Code**
+- 🔑 **90 providers**: 33 permanent free tiers, 29 with renewing credits, 28 one-time trials. **83 need no credit card.**
+- 🧠 **460 free model routes** (264 distinct models): chat, reasoning, coding, vision, embeddings, speech, image and video
+- 🤖 **11 providers speak the Anthropic API**, so they plug straight into **Claude Code**
 - 📄 **A page for every provider**: what's free, limits, sign-up friction, base URL, every model ID, curl + Python + Claude Code snippets
 - 🔁 **Failover-ready**: the same model free on up to 15 hosts, plus a runnable router that rotates when you hit a 429
 - 🪦 **Honest about change**: 259 logged changes and a graveyard of 26 free tiers that ended
@@ -51,7 +51,7 @@ The most complete, **hand-verified** list of AI APIs you can use **for free**, p
 > [!TIP]
 > **Fastest path:** grab a free key from [Google AI Studio](providers/google-ai-studio.md), [Groq](providers/groq.md) or [OpenRouter](providers/openrouter.md) (no card, 2 minutes), then run [`examples/python/basic.py`](examples/python/basic.py). Want zero sign-up? [BlockRun](providers/blockrun.md) and [Kilo AI Gateway](providers/kilo-ai-gateway.md) work with **no account at all**.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude:_build_my_free_AI_stack-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20just%20found%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-free-ai-apis%20%2C%20a%20verified%20list%20of%2089%20free%20AI%20API%20providers.%20Ask%20me%203%20quick%20questions%20one%20at%20a%20time%20%28what%20I%27m%20building%2C%20my%20country%2C%20whether%20I%20can%20add%20a%20card%20or%20verify%20a%20phone%29.%20Then%20pick%20my%20best%203%20free%20providers%20from%20that%20list%20with%20a%20failover%20order%2C%20tell%20me%20exactly%20where%20to%20get%20each%20key%2C%20and%20give%20me%20one%20Python%20file%20that%20calls%20them%20with%20automatic%20fallback%20on%20HTTP%20429.)
+[![Ask Claude](https://img.shields.io/badge/Ask_Claude:_build_my_free_AI_stack-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20just%20found%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-free-ai-apis%20%2C%20a%20verified%20list%20of%2090%20free%20AI%20API%20providers.%20Ask%20me%203%20quick%20questions%20one%20at%20a%20time%20%28what%20I%27m%20building%2C%20my%20country%2C%20whether%20I%20can%20add%20a%20card%20or%20verify%20a%20phone%29.%20Then%20pick%20my%20best%203%20free%20providers%20from%20that%20list%20with%20a%20failover%20order%2C%20tell%20me%20exactly%20where%20to%20get%20each%20key%2C%20and%20give%20me%20one%20Python%20file%20that%20calls%20them%20with%20automatic%20fallback%20on%20HTTP%20429.)
 
 ---
 
@@ -90,7 +90,7 @@ The most complete, **hand-verified** list of AI APIs you can use **for free**, p
 
 ---
 
-## 🟢 Permanent free tiers (32)
+## 🟢 Permanent free tiers (33)
 
 Ongoing free access with rate limits that **reset**. These are the ones to build on.
 
@@ -120,6 +120,7 @@ Ongoing free access with rate limits that **reset**. These are the ones to build
 | [Kado](providers/kado.md) | 2 free models, no card | 60 requests/min and 5 concurrent requests per end user · 1,000 requests per… | ✉️ Email | ✅ | — | 2 |
 | [OpenTyphoon (Typhoon API)](providers/opentyphoon.md) | 2 free models, no card | 5 requests/second, 200 RPM (text models); 20 RPM for OCR · No daily cap… | ✉️ Email | ✅ | — | 2 |
 | [Plugsky](providers/plugsky.md) | 2 free models, no card | 30 RPM · 500 requests/day (about 100/day for accounts created from 2 Nov 2026) | ✉️ Email | ✅ | — | 2 |
+| [X-APIKEY](providers/x-apikey.md) 🆕 | Daily check-in unlocks 100 requests/day and 3,000,000… | 100 requests/day; 3,000,000 tokens/model/day; invite bonus +50 requests and… | ✉️ Email | ✅ | ✅ | 2 |
 | [KRAFTON Raon](providers/krafton-raon.md) 🆕 | Raon-1 mini API is free for a limited time | Not published | ✉️ Email | ✅ | — | 1 |
 | [Mixlayer](providers/mixlayer.md) | 1 free model, no card | Per-organization, per-model RPM/TPM (values shown in console only) | ✉️ Email | ✅ | — | 1 |
 | [Routeway](providers/routeway.md) | 1 free model, no card | 5 RPM on :free models · 200 requests/day | ✉️ Email | ✅ | — | 1 |
@@ -209,7 +210,7 @@ A one-time credit or token grant for new accounts. Good for testing big models; 
 
 </details>
 
-🆕 **New this month:** [AnyAPI](providers/anyapi.md) · [NovAI](providers/novai.md) · [Synap](providers/synap.md) · [BlockRun](providers/blockrun.md) · [Merkium](providers/merkium.md) · [Munito AI](providers/munito.md) · [Logfare](providers/logfare.md) · [BeatAPI](providers/beatapi.md) · [KRAFTON Raon](providers/krafton-raon.md) · [Mixedbread](providers/mixedbread.md) · [Wallaby](providers/wallaby.md)
+🆕 **New this month:** [AnyAPI](providers/anyapi.md) · [NovAI](providers/novai.md) · [Synap](providers/synap.md) · [BlockRun](providers/blockrun.md) · [Merkium](providers/merkium.md) · [Munito AI](providers/munito.md) · [Logfare](providers/logfare.md) · [BeatAPI](providers/beatapi.md) · [KRAFTON Raon](providers/krafton-raon.md) · [Mixedbread](providers/mixedbread.md) · [Wallaby](providers/wallaby.md) · [X-APIKEY](providers/x-apikey.md)
 
 ---
 
@@ -229,15 +230,16 @@ claude
 | [FreeInference](providers/freeinference.md) | `https://freeinference.org/anthropic` | No published daily cap |
 | [Logfare](providers/logfare.md) 🆕 | `https://logfare.ai` | Fair-use limits (figures not published) |
 | [Z.AI (GLM)](providers/z-ai.md) | `https://api.z.ai/api/anthropic` | ~1 request/second (Flash models) · ~1,000 requests/day (Flash tier) |
+| [X-APIKEY](providers/x-apikey.md) 🆕 | `https://api.x-apikey.com/v1` | 100 requests/day; 3,000,000 tokens/model/day; invite bonus +50… |
 | [OpenRouter](providers/openrouter.md) | `https://openrouter.ai/api` | 20 requests/minute · 50 requests/day (up to 1000 with $10 topup) |
 
-Every other provider works through a small proxy, and local models work fully offline: **[full Claude Code guide →](guides/claude-code-with-free-models.md)** · [all 10 Anthropic-compatible providers →](providers/anthropic-compatible.md)
+Every other provider works through a small proxy, and local models work fully offline: **[full Claude Code guide →](guides/claude-code-with-free-models.md)** · [all 11 Anthropic-compatible providers →](providers/anthropic-compatible.md)
 
 ---
 
 ## 🧠 The most widely available free models
 
-The same model on many hosts = free **failover**. [All 458 free models →](models/README.md) · [Full multi-provider table →](models/multi-provider.md)
+The same model on many hosts = free **failover**. [All 460 free models →](models/README.md) · [Full multi-provider table →](models/multi-provider.md)
 
 | Model | # free providers | Max context | Vision |
 |---|---|---|---|
@@ -250,9 +252,9 @@ The same model on many hosts = free **failover**. [All 458 free models →](mode
 | **Gemma 4 26B** | 8 | 262K | — |
 | **GLM 5.3** | 8 | 1M | — |
 | **DeepSeek V4 Flash** | 7 | 1M | — |
+| **DeepSeek V4.1 Flash 1017** | 7 | 1.1M | ✅ |
 | **Llama 3.3 70B** | 6 | 131K | — |
 | **DeepSeek V4 Flash 0731** | 6 | — | — |
-| **DeepSeek V4.1 Flash 1017** | 6 | 1.1M | ✅ |
 
 **By type:** [👁️ Vision](models/vision.md) · [🔢 Embeddings & rerank](models/embeddings.md) · [🎙️ Speech & audio](models/speech-and-audio.md) · [🎨 Image & video](models/image-and-video.md)
 
@@ -320,4 +322,4 @@ Unofficial community project. Not affiliated with or endorsed by Anthropic or an
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-21 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
