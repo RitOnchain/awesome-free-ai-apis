@@ -4534,5 +4534,23 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "x-apikey",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "id": "deepseek-v4.1-flash-1017",
+    "family": "deepseek-v4.1-flash-1017",
+    "type": "chat",
+    "context": 1048576,
+    "vision": false
+  },
+  {
+    "provider": "x-apikey",
+    "name": "Tencent Hy4 Flash",
+    "id": "hy4-flash",
+    "family": "hy4-flash",
+    "type": "chat",
+    "context": 1048576,
+    "vision": false
   }
 ]

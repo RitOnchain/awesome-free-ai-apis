@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🔑 All 89 free AI API providers
+# 🔑 All 90 free AI API providers
 
-Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 82 of them need **no credit card**. Last verified **2026-12-10**.
+Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 83 of them need **no credit card**. Last verified **2026-12-21**.
 
 **Jump to:** [🟢 Permanent free tier](#-permanent-free-tier) · [🔁 Renewable credits](#-renewable-credits) · [🎁 One-time trial](#-one-time-trial) · [By category](#by-category)
 
@@ -35,6 +35,7 @@ Every provider in this list gives you **free API access** today: a permanent fre
 | [Kado](../providers/kado.md) | 🟢 Free tier | 2 free models, no card | 60 requests/min and 5 concurrent requests per end user · 1,000 requests per end user per UTC day (routed to… | ✉️ Email | ✅ | — | 2 | [Get key](https://kado.so/) |
 | [OpenTyphoon (Typhoon API)](../providers/opentyphoon.md) | 🟢 Free tier | 2 free models, no card | 5 requests/second, 200 RPM (text models); 20 RPM for OCR · No daily cap published | ✉️ Email | ✅ | — | 2 | [Get key](https://opentyphoon.ai) |
 | [Plugsky](../providers/plugsky.md) | 🟢 Free tier | 2 free models, no card | 30 RPM · 500 requests/day (about 100/day for accounts created from 2 Nov 2026) | ✉️ Email | ✅ | — | 2 | [Get key](https://plugsky.com/) |
+| [X-APIKEY](../providers/x-apikey.md) 🆕 | 🟢 Free tier | Daily check-in unlocks 100 requests/day and 3,000,000 tokens/model/day for… | 100 requests/day; 3,000,000 tokens/model/day; invite bonus +50 requests and +2,000,000 tokens per successful… | ✉️ Email | ✅ | ✅ | 2 | [Get key](https://x-apikey.com/free-token) |
 | [KRAFTON Raon](../providers/krafton-raon.md) 🆕 | 🟢 Free tier | Raon-1 mini API is free for a limited time | Not published | ✉️ Email | ✅ | — | 1 | [Get key](https://raon-console.krafton.ai/) |
 | [Mixlayer](../providers/mixlayer.md) | 🟢 Free tier | 1 free model, no card | Per-organization, per-model RPM/TPM (values shown in console only) | ✉️ Email | ✅ | — | 1 | [Get key](https://docs.mixlayer.com/credits-and-limits) |
 | [Routeway](../providers/routeway.md) | 🟢 Free tier | 1 free model, no card | 5 RPM on :free models · 200 requests/day | ✉️ Email | ✅ | — | 1 | [Get key](https://routeway.ai/) |
@@ -131,4 +132,4 @@ Every provider in this list gives you **free API access** today: a permanent fre
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-21 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

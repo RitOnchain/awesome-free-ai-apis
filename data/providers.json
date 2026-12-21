@@ -2185,5 +2185,29 @@
     "quota": "Credit-based",
     "signup": "Email / account sign-up (no card)",
     "notes": "Australian OpenAI- and Anthropic-compatible gateway for Kimi K3.1 Pro (standard and Highspeed) and Kimi K3, about 10% below list price, with no content logging. New accounts get $0.50 of trial credit."
+  },
+  {
+    "id": "x-apikey",
+    "name": "X-APIKEY",
+    "tier": "permanent",
+    "website": "https://x-apikey.com/free-token",
+    "key_url": "https://x-apikey.com/free-token",
+    "base_url": "https://api.x-apikey.com/v1",
+    "native_url": "https://api.x-apikey.com/v1",
+    "anthropic_url": "https://api.x-apikey.com/v1",
+    "free_offer": "Daily check-in unlocks 100 requests/day and 3,000,000 tokens/model/day for deepseek-v4.1-flash-1017 and hy4-flash (resets 00:00 UTC+7)",
+    "rate_limit": "100 requests/day; 3,000,000 tokens/model/day; invite bonus +50 requests and +2,000,000 tokens per successful invite",
+    "quota": "100 requests/day, 3M tokens/model/day (daily check-in)",
+    "signup": "Email registration + daily Captcha check-in (no card)",
+    "card": false,
+    "phone": false,
+    "openai_compatible": true,
+    "extra_setup": "Complete daily check-in at https://x-apikey.com/free-token to unlock quota; auto-issued credential is shown on that page.",
+    "notes": "X-APIKEY is an OpenAI-compatible multi-model gateway. Daily check-in at https://x-apikey.com/free-token unlocks quota for deepseek-v4.1-flash-1017 and hy4-flash (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7). Invites add +50 requests and +2,000,000 tokens per successful invite. Also offers self-serve pay-as-you-go from ~$1 USD (1 credit = 1,000 VND).",
+    "verification": "Endpoint check: GET https://x-apikey.com/api/pricing returned 51 active models including deepseek-v4.1-flash-1017 and hy4-flash (1,048,576 context).",
+    "verified": "2026-12-21",
+    "flags": [],
+    "anthropic": true,
+    "new": true
   }
 ]
