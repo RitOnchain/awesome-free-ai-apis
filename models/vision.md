@@ -1,14 +1,12 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 👁️ Free vision models (49)
+# 👁️ Free vision models (46)
 
 Chat models that accept **images** as input.
 
 | Model | Model ID | Type | Context | Provider |
 |---|---|---|---|---|
 | Command A Vision | `command-a-vision-07-2025` | chat | 128K | [Cohere](../providers/cohere.md) |
-| DeepSeek V4.1 Flash | `deepseek-v4.1-flash` | chat | 1M | [Logfare](../providers/logfare.md) 🆕 |
-| DeepSeek V4.1 Flash 1017 | `deepseek-v4.1-flash-1017` | chat | 1M | [Logfare](../providers/logfare.md) 🆕 |
 | Gemini 2.5 Flash | `gemini-2.5-flash` | chat | 1M | [Google Vertex AI express mode (Gemini Enterprise Agent Platform)](../providers/google-vertex-ai-express-mode.md) |
 | Gemini 2.5 Flash | `google/gemini-2.5-flash` | chat | 1M | [Vercel AI Gateway](../providers/vercel-ai-gateway.md) |
 | Gemini 2.5 Flash-Lite | `gemini-2.5-flash-lite` | chat | 1M | [Google Vertex AI express mode (Gemini Enterprise Agent Platform)](../providers/google-vertex-ai-express-mode.md) |
@@ -36,7 +34,6 @@ Chat models that accept **images** as input.
 | Llama 3.2 11B Vision | `@cf/meta/llama-3.2-11b-vision-instruct` | chat | 128K | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
 | Llama 4 Maverick | `meta-llama/llama-4-maverick-17b-128e-instruct-fp8` | chat | 131K | [IBM watsonx.ai (Lite plan)](../providers/ibm-watsonx-ai.md) |
 | Llama 4 Scout 17B | `@cf/meta/llama-4-scout-17b-16e-instruct` | chat | 131K | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
-| Logfare Auto (router) | `logfare/auto` | chat | — | [Logfare](../providers/logfare.md) 🆕 |
 | Nemotron 3 Nano Omni 30B | `nemotron3-omni-30b` | chat | 131K | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | Nemotron 3 Nano Omni 30B (reasoning) | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` | chat | 256K | [NVIDIA NIM](../providers/nvidia-nim.md) |
 | Nemotron 3 Nano Omni 30B A3B Reasoning | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` | chat | 256K | [BlockRun](../providers/blockrun.md) 🆕 |

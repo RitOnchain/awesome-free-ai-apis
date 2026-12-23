@@ -1,13 +1,12 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🤖 Anthropic-compatible free providers (10)
+# 🤖 Anthropic-compatible free providers (9)
 
 These providers speak the **Anthropic Messages API** (`/v1/messages`), so **Claude Code** and the Anthropic SDK can call them directly. Set `ANTHROPIC_BASE_URL` to the URL below. Full setup: [Claude Code with free models](../guides/claude-code-with-free-models.md).
 
 | Provider | Anthropic base URL | Type | Sign-up | Free allowance |
 |---|---|---|---|---|
 | [FreeInference](../providers/freeinference.md) | `https://freeinference.org/anthropic` | 🟢 Free tier | ✉️ Email | 3 free models, no card |
-| [Logfare](../providers/logfare.md) 🆕 | `https://logfare.ai` | 🟢 Free tier | ✉️ Email | Free standard-tier models with fair-use limits |
 | [Z.AI (GLM)](../providers/z-ai.md) | `https://api.z.ai/api/anthropic` | 🟢 Free tier | ✉️ Email | 3 free models, no card |
 | [OpenRouter](../providers/openrouter.md) | `https://openrouter.ai/api` | 🔁 Renews | ✉️ Email | 14 free models, no card |
 | [AIHubMix (free models)](../providers/aihubmix.md) | In provider docs | 🔁 Renews | ✉️ Email | 8 free models, no card |

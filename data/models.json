@@ -4455,33 +4455,6 @@
     "vision": false
   },
   {
-    "provider": "logfare",
-    "name": "Logfare Auto (router)",
-    "id": "logfare/auto",
-    "family": "auto",
-    "type": "chat",
-    "context": null,
-    "vision": true
-  },
-  {
-    "provider": "logfare",
-    "name": "DeepSeek V4.1 Flash",
-    "id": "deepseek-v4.1-flash",
-    "family": "deepseek-v4.1-flash",
-    "type": "chat",
-    "context": 1048576,
-    "vision": true
-  },
-  {
-    "provider": "logfare",
-    "name": "DeepSeek V4.1 Flash 1017",
-    "id": "deepseek-v4.1-flash-1017",
-    "family": "deepseek-v4.1-flash-1017",
-    "type": "chat",
-    "context": 1048576,
-    "vision": true
-  },
-  {
     "provider": "beatapi",
     "name": "DeepSeek V4.1 Flash (free)",
     "id": "deepseek-v4.1-flash-free",

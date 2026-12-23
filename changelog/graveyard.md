@@ -1,11 +1,12 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🪦 The free-tier graveyard (26)
+# 🪦 The free-tier graveyard (27)
 
 Free tiers that are **gone**. Kept here so you stop finding them in old blog posts, and so you can see how fast "free" changes. If one comes back, it moves back to the [provider list](../providers/README.md).
 
 | Provider | Ended | What happened | Link |
 |---|---|---|---|
+| **Logfare** | 2026-12-17 | Logfare has shut down completely. The provider's page states it shut down on 17 December 2026 and that user data was deleted. | [site](https://logfare.ai) |
 | **Hetzner Inference API** | 2026-12-08 | Hetzner announced that its free Inference Experiment ends on 8 December 2026. | [site](https://experiments.hetzner.com/inference) |
 | **Arli AI** | 2026-11-28 | The pricing page now starts at $15/month with no free plan. | [site](https://www.arliai.com/pricing) |
 | **Inferaft** | 2026-11-26 | The launch grant of 3M free GLM 5.3 Flash tokens has ended; the official pricing page now says there is no free tier and every model needs a plan. | — |
