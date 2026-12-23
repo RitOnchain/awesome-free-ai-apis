@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🔑 All 89 free AI API providers
+# 🔑 All 90 free AI API providers
 
-Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 82 of them need **no credit card**. Last verified **2026-12-10**.
+Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 83 of them need **no credit card**. Last verified **2026-12-24**.
 
 **Jump to:** [🟢 Permanent free tier](#-permanent-free-tier) · [🔁 Renewable credits](#-renewable-credits) · [🎁 One-time trial](#-one-time-trial) · [By category](#by-category)
 
@@ -85,6 +85,7 @@ Every provider in this list gives you **free API access** today: a permanent fre
 | Provider | Type | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models | Key |
 |---|---|---|---|---|---|---|---|---|
 | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) | 🎁 Trial | 1M tokens (+60 min audio transcription), all serverless models; Duration: One-time | Organization quota in tokens/minute (see console) | ✉️ Email | ✅ | — | 19 | [Get key](https://console.scaleway.com/generative-api/models) |
+| [NexRoute](../providers/nexroute.md) 🆕 | 🎁 Trial | $0.30 one-time credit for linking a Telegram account (no card) | 3 requests/second per key on the trial tier · One-time $0.30 credit; no daily quota | ✉️ Email | ✅ | — | 9 | [Get key](https://nexroute.run/register) |
 | [UncensoredLabs](../providers/uncensoredlabs.md) | 🎁 Trial | Free trial access for new accounts (amount not published) | No daily quota published | ✉️ Email | ✅ | — | 8 | [Get key](https://uncensoredlabs.dev/) |
 | [Baseten](../providers/baseten.md) | 🎁 Trial | Free credits for new accounts (amount not published) | 15 RPM (Basic unverified); 120 RPM (Basic verified); may vary by model | ✉️ Email | ✅ | — | 7 | [Get key](https://www.baseten.co/) |
 | [BF16](../providers/bf16.md) | 🎁 Trial | Free starter credit for new accounts (amount not published) | 180 requests/minute, 3 concurrent requests | ✉️ Email | ✅ | — | 7 | [Get key](https://bf16.ai/) |
@@ -131,4 +132,4 @@ Every provider in this list gives you **free API access** today: a permanent fre
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-24 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-24",
+    "change": "New free provider",
+    "provider": "NexRoute",
+    "models": "",
+    "details": "$0.30 one-time credit for linking a Telegram account (no card); 3 requests/second per key; OpenAI-compatible gateway for open-weight models.",
+    "website": "https://nexroute.run/"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",
