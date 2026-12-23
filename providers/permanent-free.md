@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🟢 Permanent free tier (32)
+# 🟢 Permanent free tier (31)
 
 Ongoing free access with rate limits. Quotas reset per minute, day or month and **never run out for good**. Start here.
 
@@ -25,7 +25,6 @@ Ongoing free access with rate limits. Quotas reset per minute, day or month and 
 | [Agnes AI](../providers/agnes-ai.md) | 🟢 Free tier | 3 free models, no card | About 30 RPM per account (video 2 RPM), per third-party listings | ✉️ Email | ✅ | — | 3 | [Get key](https://agnes-ai.com) |
 | [Aion Labs](../providers/aion-labs.md) | 🟢 Free tier | 3 free models, no card | Daily free credit allowance (amount not published by Aion Labs) | ✉️ Email | ✅ | — | 3 | [Get key](https://www.aionlabs.ai/pricing/) |
 | [FreeInference](../providers/freeinference.md) | 🟢 Free tier | 3 free models, no card | No published daily cap | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://freeinference.org) |
-| [Logfare](../providers/logfare.md) 🆕 | 🟢 Free tier | Free standard-tier models with fair-use limits | Fair-use limits (figures not published) | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://logfare.ai/register) |
 | [NLP Cloud](../providers/nlp-cloud.md) | 🟢 Free tier | Free plan with limited throughput, no card | Variable, very limited throughput; 2 parallel requests | ✉️ Email | ✅ | — | 3 | [Get key](https://nlpcloud.com/) |
 | [Z.AI (GLM)](../providers/z-ai.md) | 🟢 Free tier | 3 free models, no card | ~1 request/second (Flash models) · ~1,000 requests/day (Flash tier) | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://z.ai/) |
 | [Kado](../providers/kado.md) | 🟢 Free tier | 2 free models, no card | 60 requests/min and 5 concurrent requests per end user · 1,000 requests per end user per UTC day (routed to… | ✉️ Email | ✅ | — | 2 | [Get key](https://kado.so/) |
@@ -137,12 +136,6 @@ Aion Labs offers its own Aion models through an OpenAI-compatible API and a brow
 FreeInference is a free, OpenAI- and Anthropic-compatible LLM API run by the MadSys Lab at Harvard SEAS for open-source, research and education use. Sign-up is by email with no credit card, and free accounts can use GLM-5.3 Flash, DeepSeek V4 Flash, MiniMax M3 and Qwen3.6 35B (1M context on the larger models) plus bge-m3 embeddings. The quota is described as "generous" but not published, and…
 
 `https://freeinference.org/v1` · ✉️ Email · [Get key](https://freeinference.org)
-
-### [Logfare](../providers/logfare.md) 🆕
-
-Free OpenAI- and Anthropic-compatible gateway run by Solexsis Research LLC. Use logfare/auto to be routed to whichever model is up. PRIVACY: every request (prompts and completions) is logged and, after PII scrubbing, may be used in internal evaluation datasets; opt out at logfare.ai/consent. Premium models need a training opt-in.
-
-`https://logfare.ai/v1` · ✉️ Email · [Get key](https://logfare.ai/register)
 
 ### [NLP Cloud](../providers/nlp-cloud.md)
 

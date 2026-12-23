@@ -2057,32 +2057,6 @@
   },
   {
     "native_url": "",
-    "anthropic_url": "https://logfare.ai",
-    "extra_setup": "",
-    "verification": "",
-    "flags": [
-      "logs-prompts"
-    ],
-    "verified": "2026-12-10",
-    "openai_compatible": true,
-    "card": false,
-    "phone": false,
-    "anthropic": true,
-    "new": true,
-    "id": "logfare",
-    "name": "Logfare",
-    "tier": "permanent",
-    "website": "https://logfare.ai",
-    "key_url": "https://logfare.ai/register",
-    "base_url": "https://logfare.ai/v1",
-    "free_offer": "Free standard-tier models with fair-use limits",
-    "rate_limit": "Fair-use limits (figures not published)",
-    "quota": "Not published",
-    "signup": "Username + password only (no email, no card)",
-    "notes": "Free OpenAI- and Anthropic-compatible gateway run by Solexsis Research LLC. Use logfare/auto to be routed to whichever model is up. PRIVACY: every request (prompts and completions) is logged and, after PII scrubbing, may be used in internal evaluation datasets; opt out at logfare.ai/consent. Premium models need a training opt-in."
-  },
-  {
-    "native_url": "",
     "anthropic_url": "",
     "extra_setup": "",
     "verification": "",

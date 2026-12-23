@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-23",
+    "change": "Free tier ended",
+    "provider": "Logfare",
+    "models": "",
+    "details": "Logfare shut down completely on 17 December 2026; the site says user data was deleted.",
+    "website": "https://logfare.ai"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",

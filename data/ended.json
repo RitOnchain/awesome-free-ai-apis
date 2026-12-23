@@ -1,5 +1,12 @@
 [
   {
+    "name": "Logfare",
+    "ended": "2026-12-17",
+    "details": "Logfare has shut down completely. The provider's page states it shut down on 17 December 2026 and that user data was deleted.",
+    "description": "A free OpenAI- and Anthropic-compatible gateway run by Solexsis Research LLC. A router (logfare/auto) picked whichever model was up; the free tier also served DeepSeek V4.1 Flash variants with 1M context and vision. Fair-use limits, figures not published. Sign-up was username + password only, no email, no card. Every request (prompts and completions) was logged and could be used in internal evaluation datasets unless the user opted out.",
+    "website": "https://logfare.ai"
+  },
+  {
     "name": "Hetzner Inference API",
     "ended": "2026-12-08",
     "details": "Hetzner announced that its free Inference Experiment ends on 8 December 2026.",

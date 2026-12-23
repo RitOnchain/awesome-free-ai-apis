@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🔑 All 89 free AI API providers
+# 🔑 All 88 free AI API providers
 
-Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 82 of them need **no credit card**. Last verified **2026-12-10**.
+Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 81 of them need **no credit card**. Last verified **2026-12-10**.
 
 **Jump to:** [🟢 Permanent free tier](#-permanent-free-tier) · [🔁 Renewable credits](#-renewable-credits) · [🎁 One-time trial](#-one-time-trial) · [By category](#by-category)
 
@@ -29,7 +29,6 @@ Every provider in this list gives you **free API access** today: a permanent fre
 | [Agnes AI](../providers/agnes-ai.md) | 🟢 Free tier | 3 free models, no card | About 30 RPM per account (video 2 RPM), per third-party listings | ✉️ Email | ✅ | — | 3 | [Get key](https://agnes-ai.com) |
 | [Aion Labs](../providers/aion-labs.md) | 🟢 Free tier | 3 free models, no card | Daily free credit allowance (amount not published by Aion Labs) | ✉️ Email | ✅ | — | 3 | [Get key](https://www.aionlabs.ai/pricing/) |
 | [FreeInference](../providers/freeinference.md) | 🟢 Free tier | 3 free models, no card | No published daily cap | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://freeinference.org) |
-| [Logfare](../providers/logfare.md) 🆕 | 🟢 Free tier | Free standard-tier models with fair-use limits | Fair-use limits (figures not published) | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://logfare.ai/register) |
 | [NLP Cloud](../providers/nlp-cloud.md) | 🟢 Free tier | Free plan with limited throughput, no card | Variable, very limited throughput; 2 parallel requests | ✉️ Email | ✅ | — | 3 | [Get key](https://nlpcloud.com/) |
 | [Z.AI (GLM)](../providers/z-ai.md) | 🟢 Free tier | 3 free models, no card | ~1 request/second (Flash models) · ~1,000 requests/day (Flash tier) | ✉️ Email | ✅ | ✅ | 3 | [Get key](https://z.ai/) |
 | [Kado](../providers/kado.md) | 🟢 Free tier | 2 free models, no card | 60 requests/min and 5 concurrent requests per end user · 1,000 requests per end user per UTC day (routed to… | ✉️ Email | ✅ | — | 2 | [Get key](https://kado.so/) |
