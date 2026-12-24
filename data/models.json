@@ -4534,5 +4534,86 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "GPT-OSS 120B",
+    "id": "gpt-oss-120b",
+    "family": "gpt-oss-120b",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "GPT-OSS 20B",
+    "id": "gpt-oss-20b",
+    "family": "gpt-oss-20b",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "GLM-4.7-Flash",
+    "id": "glm-4.7-flash",
+    "family": "glm-4.7-flash",
+    "type": "chat",
+    "context": 131072,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Qwen3.8 27B",
+    "id": "qwen3.8-27b",
+    "family": "qwen3.8-27b",
+    "type": "chat",
+    "context": null,
+    "vision": true
+  },
+  {
+    "provider": "nexroute",
+    "name": "Gemma 4 26B A4B IT",
+    "id": "gemma-4-26b-a4b-it",
+    "family": "gemma-4-26b-a4b-it",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Llama 3.3 70B Instruct FP8 Fast",
+    "id": "llama-3.3-70b-instruct-fp8-fast",
+    "family": "llama-3.3-70b-instruct",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Llama 4 Scout 17B 16E Instruct",
+    "id": "llama-4-scout-17b-16e-instruct",
+    "family": "llama-4-scout-17b-16e-instruct",
+    "type": "chat",
+    "context": null,
+    "vision": true
+  },
+  {
+    "provider": "nexroute",
+    "name": "Whisper Large v3 Turbo",
+    "id": "whisper-large-v3-turbo",
+    "family": "whisper-large-v3-turbo",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "FLUX.1 Schnell",
+    "id": "flux-1-schnell",
+    "family": "flux-1-schnell",
+    "type": "image",
+    "context": null,
+    "vision": false
   }
 ]

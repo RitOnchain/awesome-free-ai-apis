@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🎁 One-time trial (28)
+# 🎁 One-time trial (29)
 
 A **one-time** credit or token grant for new accounts. Great for testing a big model; not for production.
 
@@ -10,6 +10,7 @@ A **one-time** credit or token grant for new accounts. Great for testing a big m
 | Provider | Type | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models | Key |
 |---|---|---|---|---|---|---|---|---|
 | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) | 🎁 Trial | 1M tokens (+60 min audio transcription), all serverless models; Duration: One-time | Organization quota in tokens/minute (see console) | ✉️ Email | ✅ | — | 19 | [Get key](https://console.scaleway.com/generative-api/models) |
+| [NexRoute](../providers/nexroute.md) 🆕 | 🎁 Trial | $0.30 one-time credit for linking a Telegram account (no card) | 3 requests/second per key on the trial tier · One-time $0.30 credit; no daily quota | ✉️ Email | ✅ | — | 9 | [Get key](https://nexroute.run/register) |
 | [UncensoredLabs](../providers/uncensoredlabs.md) | 🎁 Trial | Free trial access for new accounts (amount not published) | No daily quota published | ✉️ Email | ✅ | — | 8 | [Get key](https://uncensoredlabs.dev/) |
 | [Baseten](../providers/baseten.md) | 🎁 Trial | Free credits for new accounts (amount not published) | 15 RPM (Basic unverified); 120 RPM (Basic verified); may vary by model | ✉️ Email | ✅ | — | 7 | [Get key](https://www.baseten.co/) |
 | [BF16](../providers/bf16.md) | 🎁 Trial | Free starter credit for new accounts (amount not published) | 180 requests/minute, 3 concurrent requests | ✉️ Email | ✅ | — | 7 | [Get key](https://bf16.ai/) |
@@ -43,6 +44,12 @@ A **one-time** credit or token grant for new accounts. Great for testing a big m
 European cloud provider with managed, OpenAI-compatible Generative APIs hosted in France. Every account gets 1M free tokens (plus 60 minutes of audio transcription) across all serverless models, including GPT-OSS 120B, DeepSeek V4.1 Flash, GLM-5.3, Gemma 4, Qwen3.8 and Mistral models. GDPR-friendly, data stays in the EU.
 
 `https://api.scaleway.ai/v1` · ✉️ Email · [Get key](https://console.scaleway.com/generative-api/models)
+
+### [NexRoute](../providers/nexroute.md) 🆕
+
+Commercial OpenAI-compatible API gateway and aggregator for open-weight models (chat, embeddings, image generation and audio transcription) with its own billing and limits. New accounts get $0.30 after linking Telegram, one credit per Telegram account; 3 requests/second per key on the Trial tier and 30 on the Pro tier once the account has deposited $2 or more in total. Top-ups are crypto only…
+
+`https://nexroute.run/v1` · ✉️ Email · [Get key](https://nexroute.run/register)
 
 ### [UncensoredLabs](../providers/uncensoredlabs.md)
 
@@ -216,4 +223,4 @@ Tencent Cloud's model marketplace grants new users a one-time trial of 1 million
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-24 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
