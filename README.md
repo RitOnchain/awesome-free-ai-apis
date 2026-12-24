@@ -277,6 +277,7 @@ The same model on many hosts = free **failover**. [All 458 free models →](mode
 | [🔒 Privacy & commercial use](guides/privacy-and-commercial-use.md) | Who logs your prompts, who trains on them, what you can ship |
 | [❓ FAQ](guides/faq.md) | Is it really free? Why did my key stop working? And more |
 | [🧪 Examples](examples/README.md) | Runnable Python, Node and curl, including an automatic failover client |
+| [📊 AIModels.sh](https://aimodels.sh/) | Developer AI model directory comparing 170+ models across 19 providers by pricing, context window, and benchmarks |
 
 ---
 
