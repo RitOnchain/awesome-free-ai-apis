@@ -7,7 +7,7 @@
 
 > $0.30 one-time credit for linking a Telegram account (no card)
 
-OpenAI-compatible gateway for open-weight models (chat, embeddings, image generation and audio transcription) that run on a third-party host's infrastructure. New accounts get $0.30 after linking Telegram, one credit per Telegram account; 3 requests/second per key until the account has deposited $2 or more in total, then 30. Top-ups are crypto only (USDT).
+Commercial OpenAI-compatible API gateway and aggregator for open-weight models (chat, embeddings, image generation and audio transcription) with its own billing and limits. New accounts get $0.30 after linking Telegram, one credit per Telegram account; 3 requests/second per key on the Trial tier and 30 on the Pro tier once the account has deposited $2 or more in total. Top-ups are crypto only (USDT).
 
 ## At a glance
 
