@@ -4534,5 +4534,248 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "aura-2-en",
+    "id": "aura-2-en",
+    "family": "aura-2-en",
+    "type": "speech",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "aura-2-es",
+    "id": "aura-2-es",
+    "family": "aura-2-es",
+    "type": "speech",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "nova-3",
+    "id": "nova-3",
+    "family": "nova-3",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "whisper",
+    "id": "whisper",
+    "family": "whisper",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Whisper Large v3 Turbo",
+    "id": "whisper-large-v3-turbo",
+    "family": "whisper-large-v3-turbo",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Gemma SEA-LION v4 27B",
+    "id": "gemma-sea-lion-v4-27b-it",
+    "family": "gemma-sea-lion-v4-27b-it",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Granite 4.0 H Micro",
+    "id": "granite-4.0-h-micro",
+    "family": "granite-4.0-h-micro",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Llama 3.3 70B Instruct FP8 Fast",
+    "id": "llama-3.3-70b-instruct-fp8-fast",
+    "family": "llama-3.3-70b-instruct-fp8-fast",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "phonellm-mini-alpha-2",
+    "id": "phonellm-mini-alpha-2",
+    "family": "phonellm-mini-alpha-2",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "bge-base-en-v1.5",
+    "id": "bge-base-en-v1.5",
+    "family": "bge-base-en-v1.5",
+    "type": "embedding",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "bge-large-en-v1.5",
+    "id": "bge-large-en-v1.5",
+    "family": "bge-large-en-v1.5",
+    "type": "embedding",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "BGE-M3 (embeddings)",
+    "id": "bge-m3",
+    "family": "bge-m3",
+    "type": "embedding",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "bge-small-en-v1.5",
+    "id": "bge-small-en-v1.5",
+    "family": "bge-small-en-v1.5",
+    "type": "embedding",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "embeddinggemma-2",
+    "id": "embeddinggemma-2",
+    "family": "embeddinggemma-2",
+    "type": "embedding",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "plamo-embedding-1b",
+    "id": "plamo-embedding-1b",
+    "family": "plamo-embedding-1b",
+    "type": "embedding",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Qwen3 Embedding 0.6B",
+    "id": "qwen3-embedding-0.6b",
+    "family": "qwen3-embedding-0.6b",
+    "type": "embedding",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "FLUX.1 Schnell",
+    "id": "flux-1-schnell",
+    "family": "flux-1-schnell",
+    "type": "image",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "FLUX.2 Dev (image)",
+    "id": "flux-2-dev",
+    "family": "flux-2-dev",
+    "type": "image",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "flux-2-klein-4b",
+    "id": "flux-2-klein-4b",
+    "family": "flux-2-klein-4b",
+    "type": "image",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "flux-2-klein-9b",
+    "id": "flux-2-klein-9b",
+    "family": "flux-2-klein-9b",
+    "type": "image",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Gemma 4 26B A4B IT",
+    "id": "gemma-4-26b-a4b-it",
+    "family": "gemma-4-26b-a4b-it",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "GLM-4.7-Flash",
+    "id": "glm-4.7-flash",
+    "family": "glm-4.7-flash",
+    "type": "chat",
+    "context": 131072,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "GPT-OSS 120B",
+    "id": "gpt-oss-120b",
+    "family": "gpt-oss-120b",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "GPT-OSS 20B",
+    "id": "gpt-oss-20b",
+    "family": "gpt-oss-20b",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "qwen2.5-coder-32b-instruct",
+    "id": "qwen2.5-coder-32b-instruct",
+    "family": "qwen2.5-coder-32b-instruct",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Qwen3.8 27B",
+    "id": "qwen3.8-27b",
+    "family": "qwen3.8-27b",
+    "type": "chat",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "nexroute",
+    "name": "Llama 4 Scout 17B 16E Instruct",
+    "id": "llama-4-scout-17b-16e-instruct",
+    "family": "llama-4-scout-17b-16e-instruct",
+    "type": "chat",
+    "context": null,
+    "vision": true
   }
 ]

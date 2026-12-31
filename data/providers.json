@@ -2185,5 +2185,29 @@
     "quota": "Credit-based",
     "signup": "Email / account sign-up (no card)",
     "notes": "Australian OpenAI- and Anthropic-compatible gateway for Kimi K3.1 Pro (standard and Highspeed) and Kimi K3, about 10% below list price, with no content logging. New accounts get $0.50 of trial credit."
+  },
+  {
+    "id": "nexroute",
+    "name": "NexRoute",
+    "tier": "permanent",
+    "website": "https://nexroute.run/",
+    "key_url": "https://nexroute.run/register",
+    "base_url": "https://nexroute.run/v1",
+    "native_url": "",
+    "anthropic_url": "",
+    "anthropic": false,
+    "free_offer": "Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free; an optional linked Telegram does not change the quota (no card, no phone)",
+    "rate_limit": "1 request/second per key, one request at a time, on the free tier; 3 requests/second per key before a top-up, 30 after",
+    "quota": "Free tier: 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, the same with or without a linked Telegram account; resets at 00:00 UTC; max_tokens above 2048, or none, is treated as 2048 on free requests; plus an optional one-time $0.30 credit for linking Telegram, for the paid models",
+    "signup": "Email / account sign-up (no card, no phone); Telegram is optional and does not change the free quota",
+    "card": false,
+    "phone": false,
+    "openai_compatible": true,
+    "extra_setup": "None for the free tier. Optional: link a Telegram account in the dashboard for a one-time $0.30 credit for the paid models",
+    "notes": "Commercial OpenAI-compatible API gateway and aggregator for open-weight models (chat, embeddings, image generation, text-to-speech and audio transcription) with its own billing and limits, 27 models. The permanent free tier covers granite-4.0-h-micro and bge-base-en-v1.5 with a daily quota of 100,000 tokens and 200 requests for every account right after e-mail sign-up, not changed by a linked Telegram account; on free requests max_tokens above 2048 is treated as 2048; past the quota a free model is served for the balance if there is one, else the API answers 429 until the reset. An optional linked Telegram account pays a one-time $0.30 credit for the paid models, one credit per Telegram account. A key makes 3 requests/second before the first top-up and 30 after it. Top-ups are crypto only (USDT).",
+    "verification": "",
+    "verified": "2026-12-31",
+    "flags": [],
+    "new": true
   }
 ]

@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 📜 Free tier changes (259)
+# 📜 Free tier changes (262)
 
 Every free model or provider that was added, removed or changed, newest first.
 
@@ -8,6 +8,9 @@ Every free model or provider that was added, removed or changed, newest first.
 
 | Date | Change | Provider | Models | Details |
 |---|---|---|---|---|
+| 2026-12-31 | • Free quota raised | NexRoute | Granite 4.0 H Micro, BGE Base EN v1.5 (embeddings) | Free quota raised the same day: 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free; a linked Telegram account is now optional, does not change the quota… |
+| 2026-12-31 | ➕ Free models added | NexRoute | Granite 4.0 H Micro, BGE-M3 (embeddings) | Permanent free tier launched: granite-4.0-h-micro and bge-base-en-v1.5, 10,000 tokens and 20 requests a day by e-mail (30,000 and 60 with a Telegram account linked); moves from a one-time trial to a… |
+| 2026-12-24 | 🆕 New free provider | NexRoute | — | $0.30 one-time credit for linking a Telegram account (no card); 3 requests/second per key; OpenAI-compatible gateway for open-weight models. |
 | 2026-12-10 | 🆕 New free provider | AnyAPI | — | Free plan with 100K AnyTokens/day plus zero-priced (free) models. |
 | 2026-12-10 | 🆕 New free provider | NovAI | — | 5 free Chinese models (GLM-4.7-Flash, GLM-4.6V-Flash, CogView-3-Flash, CogVideoX-Flash…), 10 calls/day, 5 RPM, no card. |
 | 2026-12-10 | 🆕 New free provider | Synap | — | Daily free allowance on Qwen3 Coder 30B served on its own GPUs, 10 RPM per key. |
@@ -277,4 +280,4 @@ Every free model or provider that was added, removed or changed, newest first.
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

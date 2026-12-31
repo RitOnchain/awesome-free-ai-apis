@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🧠 Every free model (458)
+# 🧠 Every free model (485)
 
-458 free model routes across 89 providers (263 distinct models). Sorted by how many providers offer them free.
+485 free model routes across 90 providers (281 distinct models). Sorted by how many providers offer them free.
 
 **Browse by type:** [💬 Chat & reasoning](#-chat--reasoning) · [👁️ Vision](vision.md) · [🔢 Embeddings & rerank](embeddings.md) · [🎙️ Speech & audio](speech-and-audio.md) · [🎨 Image & video](image-and-video.md) · [🔁 On many providers](multi-provider.md)
 
@@ -13,21 +13,21 @@
 
 | Model | Example ID | Context | Vision | Free on |
 |---|---|---|---|---|
+| **Qwen3.8 27B** | `Qwen3.8-27B` | 262K | — | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AMD Token Lab](../providers/amd-token-lab.md), [AxForge](../providers/axforge.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [Hyperbolic](../providers/hyperbolic.md), [LLMTR](../providers/llmtr.md), [Moark (Gitee AI)](../providers/moark.md), [ModelScope](../providers/modelscope.md), [Munito AI](../providers/munito.md) 🆕, [NexRoute](../providers/nexroute.md) 🆕, [Novita AI](../providers/novita-ai.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Regolo.ai](../providers/regolo-ai.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [VLM Run Gateway](../providers/vlm-run-gateway.md) |
 | **GLM 5.3 Flash** | `GLM-5.3-Flash` | 1M | — | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AxForge](../providers/axforge.md), [Baseten](../providers/baseten.md), [Dahl Inference](../providers/dahl-inference.md), [Fireworks AI](../providers/fireworks-ai.md), [Friendli AI](../providers/friendli-ai.md), [Gonka Broker](../providers/gonka-broker.md), [Hyperbolic](../providers/hyperbolic.md), [Moark (Gitee AI)](../providers/moark.md), [Munito AI](../providers/munito.md) 🆕, [NVIDIA NIM](../providers/nvidia-nim.md), [OrcaRouter](../providers/orcarouter.md), [Pollinations.ai](../providers/pollinations-ai.md), [Runcrate (free inference)](../providers/runcrate.md), [Sail Research](../providers/sail-research.md) |
-| **Qwen3.8 27B** | `Qwen3.8-27B` | 262K | — | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AMD Token Lab](../providers/amd-token-lab.md), [AxForge](../providers/axforge.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [Hyperbolic](../providers/hyperbolic.md), [LLMTR](../providers/llmtr.md), [Moark (Gitee AI)](../providers/moark.md), [ModelScope](../providers/modelscope.md), [Munito AI](../providers/munito.md) 🆕, [Novita AI](../providers/novita-ai.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Regolo.ai](../providers/regolo-ai.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [VLM Run Gateway](../providers/vlm-run-gateway.md) |
+| **GPT OSS 120B** | `gpt-oss-120b` | 131K | — | [Baseten](../providers/baseten.md), [Cerebras](../providers/cerebras.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Fireworks AI](../providers/fireworks-ai.md), [Groq](../providers/groq.md), [IBM watsonx.ai (Lite plan)](../providers/ibm-watsonx-ai.md), [Inferbase](../providers/inferbase.md), [Modal](../providers/modal.md), [NexRoute](../providers/nexroute.md) 🆕, [NLP Cloud](../providers/nlp-cloud.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Regolo.ai](../providers/regolo-ai.md), [Runcrate (free inference)](../providers/runcrate.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) |
 | **DeepSeek V4.1 Flash** | `DeepSeek-V4.1-Flash` | 1.1M | ✅ | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AMD Token Lab](../providers/amd-token-lab.md), [Baseten](../providers/baseten.md), [BF16](../providers/bf16.md), [Fireworks AI](../providers/fireworks-ai.md), [Hyperbolic](../providers/hyperbolic.md), [LLMTR](../providers/llmtr.md), [Logfare](../providers/logfare.md) 🆕, [ModelScope](../providers/modelscope.md), [OrcaRouter](../providers/orcarouter.md), [Runcrate (free inference)](../providers/runcrate.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [Token Harbor](../providers/token-harbor.md), [Zro (MoonMath)](../providers/zro.md) |
-| **GPT OSS 120B** | `gpt-oss-120b` | 131K | — | [Baseten](../providers/baseten.md), [Cerebras](../providers/cerebras.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Fireworks AI](../providers/fireworks-ai.md), [Groq](../providers/groq.md), [IBM watsonx.ai (Lite plan)](../providers/ibm-watsonx-ai.md), [Inferbase](../providers/inferbase.md), [Modal](../providers/modal.md), [NLP Cloud](../providers/nlp-cloud.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Regolo.ai](../providers/regolo-ai.md), [Runcrate (free inference)](../providers/runcrate.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) |
 | **Gemma 4 31B** | `gemma4-31b` | 262K | — | [AIHubMix (free models)](../providers/aihubmix.md), [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AMD Token Lab](../providers/amd-token-lab.md), [Friendli AI](../providers/friendli-ai.md), [Google AI Studio](../providers/google-ai-studio.md), [Inferbase](../providers/inferbase.md), [LLMTR](../providers/llmtr.md), [NVIDIA NIM](../providers/nvidia-nim.md), [OpenRouter](../providers/openrouter.md), [Regolo.ai](../providers/regolo-ai.md), [Requesty](../providers/requesty.md), [Sail Research](../providers/sail-research.md) |
-| **GLM 4.7 Flash** | `glm-4.7-flash` | 202K | — | [AIHubMix (free models)](../providers/aihubmix.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Kiosapi.id](../providers/kiosapi-id.md), [MegaNova AI](../providers/meganova-ai.md), [ModelScope](../providers/modelscope.md), [NovAI](../providers/novai.md) 🆕, [Vercel AI Gateway](../providers/vercel-ai-gateway.md), [Z.AI (GLM)](../providers/z-ai.md), [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) |
+| **GLM 4.7 Flash** | `glm-4.7-flash` | 202K | — | [AIHubMix (free models)](../providers/aihubmix.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Kiosapi.id](../providers/kiosapi-id.md), [MegaNova AI](../providers/meganova-ai.md), [ModelScope](../providers/modelscope.md), [NexRoute](../providers/nexroute.md) 🆕, [NovAI](../providers/novai.md) 🆕, [Vercel AI Gateway](../providers/vercel-ai-gateway.md), [Z.AI (GLM)](../providers/z-ai.md), [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) |
 | **Gemma 4 26B** | `gemma-4-26b-a4b` | 262K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Google AI Studio](../providers/google-ai-studio.md), [Kiosapi.id](../providers/kiosapi-id.md), [Modal](../providers/modal.md), [OpenRouter](../providers/openrouter.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [VLM Run Gateway](../providers/vlm-run-gateway.md) |
 | **GLM 5.3** | `glm-5.3` | 1M | — | [Baseten](../providers/baseten.md), [BF16](../providers/bf16.md), [Fireworks AI](../providers/fireworks-ai.md), [LLMTR](../providers/llmtr.md), [Novita AI](../providers/novita-ai.md), [Runcrate (free inference)](../providers/runcrate.md), [Sail Research](../providers/sail-research.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | **DeepSeek V4 Flash** | `deepseek-v4-flash` | 1M | — | [AMD Token Lab](../providers/amd-token-lab.md), [FreeInference](../providers/freeinference.md), [Inferbase](../providers/inferbase.md), [Munito AI](../providers/munito.md) 🆕, [OrcaRouter](../providers/orcarouter.md), [Pollinations.ai](../providers/pollinations-ai.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | **DeepSeek V4 Flash 0731** | `deepseek-v4-flash-0731` | — | — | [BazaarLink](../providers/bazaarlink.md), [Dahl Inference](../providers/dahl-inference.md), [Gonka Broker](../providers/gonka-broker.md), [Hyperbolic](../providers/hyperbolic.md), [Moark (Gitee AI)](../providers/moark.md), [ModelScope](../providers/modelscope.md) |
 | **DeepSeek V4.1 Flash 1017** | `DeepSeek-V4.1-Flash-1017` | 1.1M | ✅ | [CheapLLM](../providers/cheapllm.md), [Logfare](../providers/logfare.md) 🆕, [Munito AI](../providers/munito.md) 🆕, [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Sail Research](../providers/sail-research.md), [UncensoredLabs](../providers/uncensoredlabs.md) |
 | **Llama 3.3 70B** | `meta/llama-3.3-70b` | 131K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [IBM watsonx.ai (Lite plan)](../providers/ibm-watsonx-ai.md), [Novita AI](../providers/novita-ai.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) |
+| **GPT OSS 20B** | `gpt-oss-20b` | 131K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [NexRoute](../providers/nexroute.md) 🆕, [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Pollinations.ai](../providers/pollinations-ai.md) |
 | **MiniMax M3.1 Flash** | `minimax-m3.1-flash` | 1M | — | [BlockRun](../providers/blockrun.md) 🆕, [NVIDIA NIM](../providers/nvidia-nim.md), [Routeway](../providers/routeway.md), [UncensoredLabs](../providers/uncensoredlabs.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) |
 | **Nemotron 3 Ultra 550B** | `nvidia/nemotron-3-ultra-550b` | 1M | — | [AIHubMix (free models)](../providers/aihubmix.md), [BlockRun](../providers/blockrun.md) 🆕, [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [LLMTR](../providers/llmtr.md), [NVIDIA NIM](../providers/nvidia-nim.md) |
-| **GPT OSS 20B** | `gpt-oss-20b` | 131K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Pollinations.ai](../providers/pollinations-ai.md) |
 | **Kimi K3** | `kimi-k3` | 1M | — | [Baseten](../providers/baseten.md), [Fireworks AI](../providers/fireworks-ai.md), [Sail Research](../providers/sail-research.md), [Wallaby](../providers/wallaby.md) 🆕 |
 | **Kimi K3.1 Pro** | `kimi-k3.1-pro` | 1M | ✅ | [BF16](../providers/bf16.md), [NVIDIA NIM](../providers/nvidia-nim.md), [UncensoredLabs](../providers/uncensoredlabs.md), [Wallaby](../providers/wallaby.md) 🆕 |
 | **MiMo V2.6 Flash** | `MiMo-V2.6-Flash` | 262K | — | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AxForge](../providers/axforge.md), [Hyperbolic](../providers/hyperbolic.md), [Token Harbor](../providers/token-harbor.md) |
@@ -53,6 +53,7 @@
 | **GLM-4.1V-Thinking-Flash** | `glm-4.1v-thinking-flash` | 128K | ✅ | [NovAI](../providers/novai.md) 🆕, [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) |
 | **GLM-4.5-Flash** | `glm-4.5-flash` | 128K | — | [Z.AI (GLM)](../providers/z-ai.md), [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) |
 | **GLM-5.2** | `glm5.2` | — | — | [ModelScope](../providers/modelscope.md), [Regolo.ai](../providers/regolo-ai.md) |
+| **Granite 4.0 H Micro** | `granite-4.0-h-micro` | 131K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [NexRoute](../providers/nexroute.md) 🆕 |
 | **Inkling 2 Small** | `thinkingmachines/inkling-2-small` | 1.1M | ✅ | [BlockRun](../providers/blockrun.md) 🆕, [OpenRouter](../providers/openrouter.md) |
 | **L3 8B Stheno v3.2** | `Sao10K/L3-8B-Stheno-v3.2` | 8K | — | [AI Horde (OpenAI-compatible front)](../providers/ai-horde.md), [MegaNova AI](../providers/meganova-ai.md) |
 | **LFM3 1.7B** | `liquid/lfm-3-1.7b:free` | 262K | — | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [OpenRouter](../providers/openrouter.md) |
@@ -64,6 +65,7 @@
 | **Nemotron 3 Nano Omni Reasoning** | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` | 256K | ✅ | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [Requesty](../providers/requesty.md) |
 | **NVIDIA Nemotron 3 Ultra** | `nvidia/nemotron-3-ultra-550b-a55b` | 1M | — | [OpenRouter](../providers/openrouter.md), [Requesty](../providers/requesty.md) |
 | **Particle-1** | `particle-ai/particle-1:free` | 1.1M | — | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [OpenRouter](../providers/openrouter.md) |
+| **qwen2.5-coder-32b-instruct** | `qwen2.5-coder-32b-instruct` | 131K | — | [AnyAPI](../providers/anyapi.md) 🆕, [NexRoute](../providers/nexroute.md) 🆕 |
 | **Qwen3 Coder 30B** | `qwen3-coder-30b` | 128K | — | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [Synap](../providers/synap.md) 🆕 |
 | **Qwen3.5 0.8B** | `qwen3.5:0.8b` | 262K | — | [Inpherio](../providers/inpherio.md), [VLM Run Gateway](../providers/vlm-run-gateway.md) |
 | **Qwen3.5 9B** | `Qwen3.5-9B` | 256K | — | [Modal](../providers/modal.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
@@ -128,8 +130,10 @@
 | **Gemma 3 27B IT** | `gemma-3-27b-it` | 40K | ✅ | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | **Gemma 3n 4B** | `google/gemma-3n-4b:free` | 33K | — | [AnyAPI](../providers/anyapi.md) 🆕 |
 | **Gemma 4 12B** | `google/gemma-4-12b` | 32K | — | [Munito AI](../providers/munito.md) 🆕 |
+| **Gemma 4 26B A4B IT** | `gemma-4-26b-a4b-it` | — | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | **Gemma E4B Free** | `free-gemma-4-E4B` | 50K | — | [SimpleLLM](../providers/simplellm.md) |
 | **Gemma SEA-LION v4 27B** | `@cf/aisingapore/gemma-sea-lion-v4-27b-it` | 128K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
+| **Gemma SEA-LION v4 27B** | `gemma-sea-lion-v4-27b-it` | — | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | **GLM-4 9B 0414** | `THUDM/GLM-4-9B-0414` | 32K | — | [SiliconFlow](../providers/siliconflow.md) |
 | **GLM-4-Flash-250414** | `glm-4-flash-250414` | 128K | — | [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) |
 | **GLM-4V-Flash** | `glm-4v-flash` | 16K | — | [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) |
@@ -141,7 +145,6 @@
 | **GLM-Z1 9B** | `THUDM/GLM-Z1-9B-0414` | — | — | [SiliconFlow](../providers/siliconflow.md) |
 | **Granite 3.3 2B** | `granite3.3:2b` | 131K | — | [Inpherio](../providers/inpherio.md) |
 | **Granite 4 H Small** | `ibm/granite-4-h-small` | 131K | — | [IBM watsonx.ai (Lite plan)](../providers/ibm-watsonx-ai.md) |
-| **Granite 4.0 H Micro** | `@cf/ibm-granite/granite-4.0-h-micro` | 131K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
 | **Hanzo Zen** | `hanzo/zen` | 1M | — | [Hanzo AI](../providers/hanzo-ai.md) |
 | **Holo2 30B A3B** | `holo2-30b-a3b` | 22K | — | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | **Hunyuan Hy4 Flash** | `tencent/hy4-flash:free` | 1.1M | — | [Nous Portal](../providers/nous-portal.md) |
@@ -163,8 +166,10 @@
 | **Llama 3.1 8B Free** | `free-Llama-3.1-8B-Instruct` | 131K | — | [SimpleLLM](../providers/simplellm.md) |
 | **Llama 3.2 11B Vision** | `@cf/meta/llama-3.2-11b-vision-instruct` | 128K | ✅ | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
 | **Llama 3.2 1B Instruct** | `koboldcpp/Llama-3.2-1B-Instruct` | 32K | — | [AI Horde (OpenAI-compatible front)](../providers/ai-horde.md) |
+| **Llama 3.3 70B Instruct FP8 Fast** | `llama-3.3-70b-instruct-fp8-fast` | — | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | **Llama 4 Maverick** | `meta-llama/llama-4-maverick-17b-128e-instruct-fp8` | 131K | ✅ | [IBM watsonx.ai (Lite plan)](../providers/ibm-watsonx-ai.md) |
 | **Llama 4 Scout 17B** | `@cf/meta/llama-4-scout-17b-16e-instruct` | 131K | ✅ | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
+| **Llama 4 Scout 17B 16E Instruct** | `llama-4-scout-17b-16e-instruct` | — | ✅ | [NexRoute](../providers/nexroute.md) 🆕 |
 | **Llama SEA-LION v3.5 70B Reasoning** | `aisingapore/Llama-SEA-LION-v3.5-70B-R` | 128K | — | [SEA-LION API](../providers/sea-lion-api.md) |
 | **Logfare Auto (router)** | `logfare/auto` | — | ✅ | [Logfare](../providers/logfare.md) 🆕 |
 | **LongCat Flash Lite** | `meituan-longcat/LongCat-Flash-Lite` | — | — | [ModelScope](../providers/modelscope.md) |
@@ -193,6 +198,7 @@
 | **Nex N2.5 Pro** | `nex-agi/Nex-N2.5-Pro` | — | — | [ModelScope](../providers/modelscope.md) |
 | **North Mini Code** | `north-mini-code-1.0` | 256K | — | [Cohere](../providers/cohere.md) |
 | **NVIDIA Nemotron 3.5 Lightning** | `nvidia/nemotron-3.5-lightning:free` | 1M | — | [OpenRouter](../providers/openrouter.md) |
+| **phonellm-mini-alpha-2** | `phonellm-mini-alpha-2` | — | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | **Pixtral 12B** | `pixtral-12b-2409` | 128K | ✅ | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | **plugsky-lite** | `plugsky-lite` | — | — | [Plugsky](../providers/plugsky.md) |
 | **plugsky-micro** | `plugsky-micro` | — | — | [Plugsky](../providers/plugsky.md) |
@@ -204,7 +210,6 @@
 | **Qwen SEA-LION v4.5 27B Instruct** | `aisingapore/Qwen-SEA-LION-v4.5-27B-IT` | 262K | — | [SEA-LION API](../providers/sea-lion-api.md) |
 | **Qwen2.5 7B Instruct** | `Qwen/Qwen2.5-7B-Instruct` | — | — | [SiliconFlow](../providers/siliconflow.md) |
 | **Qwen2.5 Coder 32B** | `@cf/qwen/qwen2.5-coder-32b-instruct` | 32K | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
-| **Qwen2.5 Coder 32B Instruct** | `qwen/qwen2.5-coder-32b-instruct:free` | 131K | — | [AnyAPI](../providers/anyapi.md) 🆕 |
 | **Qwen2.5 VL 72B Instruct** | `Qwen2.5-VL-72B-Instruct` | 32K | ✅ | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | **Qwen3 235B A22B Instruct 2507** | `qwen3-235b-a22b-instruct-2507` | 250K | — | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | **Qwen3 4B** | `koboldcpp/Qwen3-4B` | 8K | — | [AI Horde (OpenAI-compatible front)](../providers/ai-horde.md) |
@@ -255,4 +260,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

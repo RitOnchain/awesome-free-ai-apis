@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🟢 Permanent free tier (32)
+# 🟢 Permanent free tier (33)
 
 Ongoing free access with rate limits. Quotas reset per minute, day or month and **never run out for good**. Start here.
 
@@ -9,6 +9,7 @@ Ongoing free access with rate limits. Quotas reset per minute, day or month and 
 
 | Provider | Type | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models | Key |
 |---|---|---|---|---|---|---|---|---|
+| [NexRoute](../providers/nexroute.md) 🆕 | 🟢 Free tier | Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 100,000 tokens… | 1 request/second per key, one request at a time, on the free tier; 3 requests/second per key before a… | ✉️ Email | ✅ | — | 27 | [Get key](https://nexroute.run/register) |
 | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | 🟢 Free tier | 26 free models, no card | 2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go) | ✉️ Email | ✅ | — | 26 | [Get key](https://endpoints.ai.cloud.ovh.net/) |
 | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) | 🟢 Free tier | 16 free models, no card | Varies by model · 10,000 neurons/day | ✉️ Email | ✅ | — | 16 | [Get key](https://dash.cloudflare.com/) |
 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md) | 🟢 Free tier | 11 free models, no card | 200 requests/hour per IP on free models (anonymous use allowed) · Default free models only | ✉️ Email | ✅ | — | 11 | [Get key](https://kilo.ai/gateway) |
@@ -41,6 +42,12 @@ Ongoing free access with rate limits. Quotas reset per minute, day or month and 
 | [iFlytek Spark Lite](../providers/iflytek-spark-lite.md) | 🟢 Free tier | 1 free model, no card | Not published | 📱 Phone | ✅ | — | 1 | [Get key](https://www.xfyun.cn/doc/spark/HTTP调用文档.html) |
 | [SenseNova (SenseTime)](../providers/sensenova.md) | 🟢 Free tier | 1 free model, no card | Not published | 📱 Phone | ✅ | — | 1 | [Get key](https://www.sensenova.cn/token-plan) |
 | [Nous Portal](../providers/nous-portal.md) | 🟢 Free tier | $0 plan, but a payment method is required at sign-up (Stripe $0 checkout) | Standard rate limits (figures not published) · Free models only (no monthly credit) | 💳 Card | ✅ | — | 4 | [Get key](https://portal.nousresearch.com) |
+
+### [NexRoute](../providers/nexroute.md) 🆕
+
+Commercial OpenAI-compatible API gateway and aggregator for open-weight models (chat, embeddings, image generation, text-to-speech and audio transcription) with its own billing and limits, 27 models. The permanent free tier covers granite-4.0-h-micro and bge-base-en-v1.5 with a daily quota of 100,000 tokens and 200 requests for every account right after e-mail sign-up, not changed by a linked…
+
+`https://nexroute.run/v1` · ✉️ Email · [Get key](https://nexroute.run/register)
 
 ### [OVH AI Endpoints](../providers/ovh-ai-endpoints.md)
 
@@ -244,4 +251,4 @@ Nous Research's official API portal for their open-weight Hermes model family. S
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
