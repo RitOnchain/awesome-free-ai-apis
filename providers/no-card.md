@@ -8,7 +8,7 @@ Email (or Google/GitHub sign-in) is all you need. Providers marked 🔓 need **n
 
 | Provider | Type | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models | Key |
 |---|---|---|---|---|---|---|---|---|
-| [NexRoute](../providers/nexroute.md) 🆕 | 🟢 Free tier | Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 10,000 tokens… | 1 request/second per key, one request at a time, on the free tier; 3 requests/second per key before a… | ✉️ Email | ✅ | — | 27 | [Get key](https://nexroute.run/register) |
+| [NexRoute](../providers/nexroute.md) 🆕 | 🟢 Free tier | Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 100,000 tokens… | 1 request/second per key, one request at a time, on the free tier; 3 requests/second per key before a… | ✉️ Email | ✅ | — | 27 | [Get key](https://nexroute.run/register) |
 | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | 🟢 Free tier | 26 free models, no card | 2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go) | ✉️ Email | ✅ | — | 26 | [Get key](https://endpoints.ai.cloud.ovh.net/) |
 | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) | 🟢 Free tier | 16 free models, no card | Varies by model · 10,000 neurons/day | ✉️ Email | ✅ | — | 16 | [Get key](https://dash.cloudflare.com/) |
 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md) | 🟢 Free tier | 11 free models, no card | 200 requests/hour per IP on free models (anonymous use allowed) · Default free models only | ✉️ Email | ✅ | — | 11 | [Get key](https://kilo.ai/gateway) |

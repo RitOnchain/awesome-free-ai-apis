@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 📜 Free tier changes (261)
+# 📜 Free tier changes (262)
 
 Every free model or provider that was added, removed or changed, newest first.
 
@@ -8,6 +8,7 @@ Every free model or provider that was added, removed or changed, newest first.
 
 | Date | Change | Provider | Models | Details |
 |---|---|---|---|---|
+| 2026-12-31 | • Free quota raised | NexRoute | Granite 4.0 H Micro, BGE Base EN v1.5 (embeddings) | Free quota raised the same day: 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free; a linked Telegram account is now optional, does not change the quota… |
 | 2026-12-31 | ➕ Free models added | NexRoute | Granite 4.0 H Micro, BGE-M3 (embeddings) | Permanent free tier launched: granite-4.0-h-micro and bge-base-en-v1.5, 10,000 tokens and 20 requests a day by e-mail (30,000 and 60 with a Telegram account linked); moves from a one-time trial to a… |
 | 2026-12-24 | 🆕 New free provider | NexRoute | — | $0.30 one-time credit for linking a Telegram account (no card); 3 requests/second per key; OpenAI-compatible gateway for open-weight models. |
 | 2026-12-10 | 🆕 New free provider | AnyAPI | — | Free plan with 100K AnyTokens/day plus zero-priced (free) models. |

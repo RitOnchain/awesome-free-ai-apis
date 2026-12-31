@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-31",
+    "change": "Free quota raised",
+    "provider": "NexRoute",
+    "models": "Granite 4.0 H Micro, BGE Base EN v1.5 (embeddings)",
+    "details": "Free quota raised the same day: 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free; a linked Telegram account is now optional, does not change the quota and pays only a one-time $0.30 credit for the paid models; max_tokens above 2048 is treated as 2048 on free requests.",
+    "website": "https://nexroute.run/"
+  },
+  {
+    "date": "2026-12-31",
     "change": "Free models added",
     "provider": "NexRoute",
     "models": "Granite 4.0 H Micro, BGE-M3 (embeddings)",

@@ -45,7 +45,7 @@ The most complete, **hand-verified** list of AI APIs you can use **for free**, p
 - 🤖 **10 providers speak the Anthropic API**, so they plug straight into **Claude Code**
 - 📄 **A page for every provider**: what's free, limits, sign-up friction, base URL, every model ID, curl + Python + Claude Code snippets
 - 🔁 **Failover-ready**: the same model free on up to 16 hosts, plus a runnable router that rotates when you hit a 429
-- 🪦 **Honest about change**: 261 logged changes and a graveyard of 26 free tiers that ended
+- 🪦 **Honest about change**: 262 logged changes and a graveyard of 26 free tiers that ended
 - 🚫 **No resellers of closed models.** Nothing here hands out "free GPT/Claude" from a stolen or shared key.
 
 > [!TIP]
@@ -283,7 +283,7 @@ The same model on many hosts = free **failover**. [All 485 free models →](mode
 
 ## 🪦 The graveyard
 
-Free tiers die fast. **26 have ended**, most recently **Hetzner Inference API** (2026-12-08), **Arli AI** (2026-11-28), **Inferaft** (2026-11-26), **IteraCompute** (2026-11-25), **Ollama Cloud** (2026-11-21), **Mistral (La Plateforme)** (2026-11-21). [See them all →](changelog/graveyard.md) · [Full change log (261 entries) →](changelog/free-tier-changes.md)
+Free tiers die fast. **26 have ended**, most recently **Hetzner Inference API** (2026-12-08), **Arli AI** (2026-11-28), **Inferaft** (2026-11-26), **IteraCompute** (2026-11-25), **Ollama Cloud** (2026-11-21), **Mistral (La Plateforme)** (2026-11-21). [See them all →](changelog/graveyard.md) · [Full change log (262 entries) →](changelog/free-tier-changes.md)
 
 ---
 

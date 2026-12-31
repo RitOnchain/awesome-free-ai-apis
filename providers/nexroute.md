@@ -5,25 +5,25 @@
 
 ![🟢 Permanent free tier](https://img.shields.io/badge/Permanent%20free%20tier-D97757?style=flat-square) ![signup](https://img.shields.io/badge/sign--up-Email-1F1E1D?style=flat-square) ![models](https://img.shields.io/badge/free_models-27-D97757?style=flat-square)
 
-> Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 10,000 tokens and 20 requests a day by e-mail, 30,000 and 60 with Telegram linked (no card)
+> Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free; an optional linked Telegram does not change the quota (no card, no phone)
 
-Commercial OpenAI-compatible API gateway and aggregator for open-weight models (chat, embeddings, image generation, text-to-speech and audio transcription) with its own billing and limits, 27 models. The permanent free tier covers granite-4.0-h-micro and bge-base-en-v1.5 with a daily quota by e-mail, tripled when a Telegram account is linked; past the quota a free model is served for the balance if there is one, else the API answers 429 until the reset. New accounts also get $0.30 once after linking Telegram, one credit per Telegram account. A key makes 3 requests/second before the first top-up and 30 after it. Top-ups are crypto only (USDT).
+Commercial OpenAI-compatible API gateway and aggregator for open-weight models (chat, embeddings, image generation, text-to-speech and audio transcription) with its own billing and limits, 27 models. The permanent free tier covers granite-4.0-h-micro and bge-base-en-v1.5 with a daily quota of 100,000 tokens and 200 requests for every account right after e-mail sign-up, not changed by a linked Telegram account; on free requests max_tokens above 2048 is treated as 2048; past the quota a free model is served for the balance if there is one, else the API answers 429 until the reset. An optional linked Telegram account pays a one-time $0.30 credit for the paid models, one credit per Telegram account. A key makes 3 requests/second before the first top-up and 30 after it. Top-ups are crypto only (USDT).
 
 ## At a glance
 
 |  |  |
 |---|---|
 | Type | 🟢 Permanent free tier |
-| What's free | Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 10,000 tokens and 20 requests a day by e-mail, 30,000 and 60 with Telegram linked (no card) |
+| What's free | Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free; an optional linked Telegram does not change the quota (no card, no phone) |
 | Rate limit | 1 request/second per key, one request at a time, on the free tier; 3 requests/second per key before a top-up, 30 after |
-| Daily / monthly limit | Free tier: 10,000 tokens and 20 requests a day by e-mail, 30,000 tokens and 60 requests with a Telegram account linked; resets at 00:00 UTC; max_tokens up to 512; plus a one-time $0.30 credit for linking Telegram |
-| Sign-up | Email / account sign-up (no card, no phone); linking Telegram raises the daily quota |
+| Daily / monthly limit | Free tier: 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, the same with or without a linked Telegram account; resets at 00:00 UTC; max_tokens above 2048, or none, is treated as 2048 on free requests; plus an optional one-time $0.30 credit for linking Telegram, for the paid models |
+| Sign-up | Email / account sign-up (no card, no phone); Telegram is optional and does not change the free quota |
 | Credit card | Not required |
 | Phone verification | Not required |
 | OpenAI-compatible base URL | `https://nexroute.run/v1` |
 | Native base URL | — |
 | Anthropic-compatible URL | — |
-| Extra setup | Optional: link a Telegram account in the dashboard for a larger daily quota and a one-time $0.30 credit |
+| Extra setup | None for the free tier. Optional: link a Telegram account in the dashboard for a one-time $0.30 credit for the paid models |
 | Website | [https://nexroute.run/](https://nexroute.run/) |
 | Get an API key | [https://nexroute.run/register](https://nexroute.run/register) |
 | Last verified | 2026-12-31 |
@@ -94,10 +94,11 @@ No native Anthropic endpoint. Put a translation proxy in front of the OpenAI end
 
 | Date | Change | Details |
 |---|---|---|
+| 2026-12-31 | Free quota raised | Free quota raised the same day: 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free; a linked Telegram account is… |
 | 2026-12-31 | Free models added | Permanent free tier launched: granite-4.0-h-micro and bge-base-en-v1.5, 10,000 tokens and 20 requests a day by e-mail (30,000 and 60 with a Telegram account… |
 | 2026-12-24 | New free provider | $0.30 one-time credit for linking a Telegram account (no card); 3 requests/second per key; OpenAI-compatible gateway for open-weight models. |
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude_to_set_it_up-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20want%20to%20use%20the%20free%20tier%20of%20NexRoute%20%28https%3A%2F%2Fnexroute.run%2F%29.%20Base%20URL%3A%20https%3A%2F%2Fnexroute.run%2Fv1.%20Walk%20me%20through%20getting%20a%20key%2C%20making%20my%20first%20call%20in%20Python%2C%20and%20staying%20inside%20the%20free%20limits%20%281%20request%2Fsecond%20per%20key%2C%20one%20request%20at%20a%20time%2C%20on%20the%20free%20tier%3B%203%20requests%2Fsecond%20per%20key%20before%20a%20top-up%2C%2030%20after%3B%20Free%20tier%3A%2010%2C000%20tokens%20and%2020%20requests%20a%20day%20by%20e-mail%2C%2030%2C000%20tokens%20and%2060%20requests%20with%20a%20Telegram%20account%20linked%3B%20resets%20at%2000%3A00%20UTC%3B%20max_tokens%20up%20to%20512%3B%20plus%20a%20one-time%20%240.30%20credit%20for%20linking%20Telegram%29.%20Also%20suggest%202%20fallback%20providers%20from%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-free-ai-apis.)
+[![Ask Claude](https://img.shields.io/badge/Ask_Claude_to_set_it_up-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20want%20to%20use%20the%20free%20tier%20of%20NexRoute%20%28https%3A%2F%2Fnexroute.run%2F%29.%20Base%20URL%3A%20https%3A%2F%2Fnexroute.run%2Fv1.%20Walk%20me%20through%20getting%20a%20key%2C%20making%20my%20first%20call%20in%20Python%2C%20and%20staying%20inside%20the%20free%20limits%20%281%20request%2Fsecond%20per%20key%2C%20one%20request%20at%20a%20time%2C%20on%20the%20free%20tier%3B%203%20requests%2Fsecond%20per%20key%20before%20a%20top-up%2C%2030%20after%3B%20Free%20tier%3A%20100%2C000%20tokens%20and%20200%20requests%20a%20day%20for%20every%20account%20right%20after%20e-mail%20sign-up%2C%20the%20same%20with%20or%20without%20a%20linked%20Telegram%20account%3B%20resets%20at%2000%3A00%20UTC%3B%20max_tokens%20above%202048%2C%20or%20none%2C%20is%20treated%20as%202048%20on%20free%20requests%3B%20plus%20an%20optional%20one-time%20%240.30%20credit%20for%20linking%20Telegram%2C%20for%20the%20paid%20models%29.%20Also%20suggest%202%20fallback%20providers%20from%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-free-ai-apis.)
 
 ---
 
