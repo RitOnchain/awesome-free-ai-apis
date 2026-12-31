@@ -3,7 +3,7 @@
 
 # 🔑 All 90 free AI API providers
 
-Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 83 of them need **no credit card**. Last verified **2026-12-24**.
+Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 83 of them need **no credit card**. Last verified **2026-12-31**.
 
 **Jump to:** [🟢 Permanent free tier](#-permanent-free-tier) · [🔁 Renewable credits](#-renewable-credits) · [🎁 One-time trial](#-one-time-trial) · [By category](#by-category)
 
@@ -13,6 +13,7 @@ Every provider in this list gives you **free API access** today: a permanent fre
 
 | Provider | Type | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models | Key |
 |---|---|---|---|---|---|---|---|---|
+| [NexRoute](../providers/nexroute.md) 🆕 | 🟢 Free tier | Permanent free tier on 2 models (granite-4.0-h-micro, bge-base-en-v1.5), 10,000 tokens… | 1 request/second per key, one request at a time, on the free tier; 3 requests/second per key before a… | ✉️ Email | ✅ | — | 27 | [Get key](https://nexroute.run/register) |
 | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | 🟢 Free tier | 26 free models, no card | 2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go) | ✉️ Email | ✅ | — | 26 | [Get key](https://endpoints.ai.cloud.ovh.net/) |
 | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) | 🟢 Free tier | 16 free models, no card | Varies by model · 10,000 neurons/day | ✉️ Email | ✅ | — | 16 | [Get key](https://dash.cloudflare.com/) |
 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md) | 🟢 Free tier | 11 free models, no card | 200 requests/hour per IP on free models (anonymous use allowed) · Default free models only | ✉️ Email | ✅ | — | 11 | [Get key](https://kilo.ai/gateway) |
@@ -85,7 +86,6 @@ Every provider in this list gives you **free API access** today: a permanent fre
 | Provider | Type | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models | Key |
 |---|---|---|---|---|---|---|---|---|
 | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) | 🎁 Trial | 1M tokens (+60 min audio transcription), all serverless models; Duration: One-time | Organization quota in tokens/minute (see console) | ✉️ Email | ✅ | — | 19 | [Get key](https://console.scaleway.com/generative-api/models) |
-| [NexRoute](../providers/nexroute.md) 🆕 | 🎁 Trial | $0.30 one-time credit for linking a Telegram account (no card) | 3 requests/second per key on the trial tier · One-time $0.30 credit; no daily quota | ✉️ Email | ✅ | — | 9 | [Get key](https://nexroute.run/register) |
 | [UncensoredLabs](../providers/uncensoredlabs.md) | 🎁 Trial | Free trial access for new accounts (amount not published) | No daily quota published | ✉️ Email | ✅ | — | 8 | [Get key](https://uncensoredlabs.dev/) |
 | [Baseten](../providers/baseten.md) | 🎁 Trial | Free credits for new accounts (amount not published) | 15 RPM (Basic unverified); 120 RPM (Basic verified); may vary by model | ✉️ Email | ✅ | — | 7 | [Get key](https://www.baseten.co/) |
 | [BF16](../providers/bf16.md) | 🎁 Trial | Free starter credit for new accounts (amount not published) | 180 requests/minute, 3 concurrent requests | ✉️ Email | ✅ | — | 7 | [Get key](https://bf16.ai/) |
@@ -132,4 +132,4 @@ Every provider in this list gives you **free API access** today: a permanent fre
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-24 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

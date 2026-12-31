@@ -1,12 +1,12 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🔁 Free models you can get from many providers (60)
+# 🔁 Free models you can get from many providers (63)
 
 The same open model is often free on several hosts. Use this page to build **failover**: when one host rate-limits you, send the same prompt to the next. See [Failover & rate limits](../guides/failover-and-rate-limits.md).
 
 | Model | Type | # free hosts | Free on | Max context | Vision |
 |---|---|---|---|---|---|
-| **Qwen3.8 27B** | chat | 16 | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AMD Token Lab](../providers/amd-token-lab.md), [AxForge](../providers/axforge.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [Hyperbolic](../providers/hyperbolic.md), [LLMTR](../providers/llmtr.md), [Moark (Gitee AI)](../providers/moark.md), [ModelScope](../providers/modelscope.md), [Munito AI](../providers/munito.md) 🆕, [NexRoute](../providers/nexroute.md) 🆕, [Novita AI](../providers/novita-ai.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Regolo.ai](../providers/regolo-ai.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [VLM Run Gateway](../providers/vlm-run-gateway.md) | 262K | ✅ |
+| **Qwen3.8 27B** | chat | 16 | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AMD Token Lab](../providers/amd-token-lab.md), [AxForge](../providers/axforge.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [Hyperbolic](../providers/hyperbolic.md), [LLMTR](../providers/llmtr.md), [Moark (Gitee AI)](../providers/moark.md), [ModelScope](../providers/modelscope.md), [Munito AI](../providers/munito.md) 🆕, [NexRoute](../providers/nexroute.md) 🆕, [Novita AI](../providers/novita-ai.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Regolo.ai](../providers/regolo-ai.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [VLM Run Gateway](../providers/vlm-run-gateway.md) | 262K | — |
 | **GLM 5.3 Flash** | chat | 15 | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AxForge](../providers/axforge.md), [Baseten](../providers/baseten.md), [Dahl Inference](../providers/dahl-inference.md), [Fireworks AI](../providers/fireworks-ai.md), [Friendli AI](../providers/friendli-ai.md), [Gonka Broker](../providers/gonka-broker.md), [Hyperbolic](../providers/hyperbolic.md), [Moark (Gitee AI)](../providers/moark.md), [Munito AI](../providers/munito.md) 🆕, [NVIDIA NIM](../providers/nvidia-nim.md), [OrcaRouter](../providers/orcarouter.md), [Pollinations.ai](../providers/pollinations-ai.md), [Runcrate (free inference)](../providers/runcrate.md), [Sail Research](../providers/sail-research.md) | 1M | — |
 | **GPT OSS 120B** | chat | 15 | [Baseten](../providers/baseten.md), [Cerebras](../providers/cerebras.md), [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Fireworks AI](../providers/fireworks-ai.md), [Groq](../providers/groq.md), [IBM watsonx.ai (Lite plan)](../providers/ibm-watsonx-ai.md), [Inferbase](../providers/inferbase.md), [Modal](../providers/modal.md), [NexRoute](../providers/nexroute.md) 🆕, [NLP Cloud](../providers/nlp-cloud.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Regolo.ai](../providers/regolo-ai.md), [Runcrate (free inference)](../providers/runcrate.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) | 131K | — |
 | **DeepSeek V4.1 Flash** | chat | 14 | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AMD Token Lab](../providers/amd-token-lab.md), [Baseten](../providers/baseten.md), [BF16](../providers/bf16.md), [Fireworks AI](../providers/fireworks-ai.md), [Hyperbolic](../providers/hyperbolic.md), [LLMTR](../providers/llmtr.md), [Logfare](../providers/logfare.md) 🆕, [ModelScope](../providers/modelscope.md), [OrcaRouter](../providers/orcarouter.md), [Runcrate (free inference)](../providers/runcrate.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [Token Harbor](../providers/token-harbor.md), [Zro (MoonMath)](../providers/zro.md) | 1.1M | ✅ |
@@ -29,6 +29,7 @@ The same open model is often free on several hosts. Use this page to build **fai
 | **Nemotron 3.5 Super VL** | chat | 4 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [LLMTR](../providers/llmtr.md), [NVIDIA NIM](../providers/nvidia-nim.md), [OpenRouter](../providers/openrouter.md) | 1M | ✅ |
 | **Qwen3.8 Flash Next** | chat | 4 | [AMD Radeon Cloud (Token Factory)](../providers/amd-radeon-cloud.md), [AxForge](../providers/axforge.md), [LLMTR](../providers/llmtr.md), [ModelScope](../providers/modelscope.md) | 500K | — |
 | **Whisper Large v3 Turbo** | transcription | 4 | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [Groq](../providers/groq.md), [NexRoute](../providers/nexroute.md) 🆕, [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | — | — |
+| **BGE-M3 (embeddings)** | embedding | 3 | [FreeInference](../providers/freeinference.md), [NexRoute](../providers/nexroute.md) 🆕, [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | 8K | — |
 | **DeepSeek V4 Pro 0813** | chat | 3 | [Baseten](../providers/baseten.md), [ModelScope](../providers/modelscope.md), [Sail Research](../providers/sail-research.md) | 1M | — |
 | **GLM-4.6V-Flash** | chat | 3 | [NovAI](../providers/novai.md) 🆕, [Z.AI (GLM)](../providers/z-ai.md), [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) | 128K | ✅ |
 | **Glyph Cluster** | chat | 3 | [BazaarLink](../providers/bazaarlink.md), [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) | 256K | — |
@@ -41,7 +42,6 @@ The same open model is often free on several hosts. Use this page to build **fai
 | **Qwen3.6 27B** | chat | 3 | [Inferbase](../providers/inferbase.md), [Modal](../providers/modal.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | 256K | — |
 | **Qwen3.6 35B A3B** | chat | 3 | [FreeInference](../providers/freeinference.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md), [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) | 262K | — |
 | **Recursive Flint v1.0** | chat | 3 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [OpenRouter](../providers/openrouter.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) | 262K | — |
-| **BGE-M3 (embeddings)** | embedding | 2 | [FreeInference](../providers/freeinference.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | 8K | — |
 | **ERNIE 5.5 Flash Preview** | chat | 2 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [OpenRouter](../providers/openrouter.md) | 1M | — |
 | **Gemini 2.5 Flash** | chat | 2 | [Google Vertex AI express mode (Gemini Enterprise Agent Platform)](../providers/google-vertex-ai-express-mode.md), [Vercel AI Gateway](../providers/vercel-ai-gateway.md) | 1M | ✅ |
 | **Gemini 3 Flash Preview** | chat | 2 | [Google AI Studio](../providers/google-ai-studio.md), [Google Vertex AI express mode (Gemini Enterprise Agent Platform)](../providers/google-vertex-ai-express-mode.md) | 1M | ✅ |
@@ -49,6 +49,7 @@ The same open model is often free on several hosts. Use this page to build **fai
 | **GLM-4.5-Flash** | chat | 2 | [Z.AI (GLM)](../providers/z-ai.md), [Zhipu BigModel (China)](../providers/zhipu-bigmodel.md) | 128K | — |
 | **GLM-5.2** | chat | 2 | [ModelScope](../providers/modelscope.md), [Regolo.ai](../providers/regolo-ai.md) | — | — |
 | **GPT-OSS Safeguard 20B** | moderation | 2 | [Groq](../providers/groq.md), [LLMTR](../providers/llmtr.md) | 131K | — |
+| **Granite 4.0 H Micro** | chat | 2 | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md), [NexRoute](../providers/nexroute.md) 🆕 | 131K | — |
 | **Inkling 2 Small** | chat | 2 | [BlockRun](../providers/blockrun.md) 🆕, [OpenRouter](../providers/openrouter.md) | 1.1M | ✅ |
 | **L3 8B Stheno v3.2** | chat | 2 | [AI Horde (OpenAI-compatible front)](../providers/ai-horde.md), [MegaNova AI](../providers/meganova-ai.md) | 8K | — |
 | **LFM3 1.7B** | chat | 2 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [OpenRouter](../providers/openrouter.md) | 262K | — |
@@ -60,7 +61,9 @@ The same open model is often free on several hosts. Use this page to build **fai
 | **Nemotron 3 Nano Omni Reasoning** | chat | 2 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [Requesty](../providers/requesty.md) | 256K | ✅ |
 | **NVIDIA Nemotron 3 Ultra** | chat | 2 | [OpenRouter](../providers/openrouter.md), [Requesty](../providers/requesty.md) | 1M | — |
 | **Particle-1** | chat | 2 | [Kilo AI Gateway](../providers/kilo-ai-gateway.md), [OpenRouter](../providers/openrouter.md) | 1.1M | — |
+| **qwen2.5-coder-32b-instruct** | chat | 2 | [AnyAPI](../providers/anyapi.md) 🆕, [NexRoute](../providers/nexroute.md) 🆕 | 131K | — |
 | **Qwen3 Coder 30B** | chat | 2 | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md), [Synap](../providers/synap.md) 🆕 | 128K | — |
+| **Qwen3 Embedding 0.6B** | embedding | 2 | [Inpherio](../providers/inpherio.md), [NexRoute](../providers/nexroute.md) 🆕 | — | — |
 | **Qwen3.5 0.8B** | chat | 2 | [Inpherio](../providers/inpherio.md), [VLM Run Gateway](../providers/vlm-run-gateway.md) | 262K | — |
 | **Qwen3.5 9B** | chat | 2 | [Modal](../providers/modal.md), [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) | 256K | — |
 | **Qwen3.8 Flash** | chat | 2 | [Qwen (Alibaba)](../providers/qwen.md), [Runcrate (free inference)](../providers/runcrate.md) | — | — |
@@ -76,4 +79,4 @@ The same open model is often free on several hosts. Use this page to build **fai
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-24 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

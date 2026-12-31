@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 👁️ Free vision models (51)
+# 👁️ Free vision models (50)
 
 Chat models that accept **images** as input.
 
@@ -54,7 +54,6 @@ Chat models that accept **images** as input.
 | Pixtral 12B | `pixtral-12b-2409` | chat | 128K | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | Qwen2.5 VL 72B Instruct | `Qwen2.5-VL-72B-Instruct` | chat | 32K | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | Qwen3 VL 30B A3B | `qwen3-vl-30b-a3b` | chat | 33K | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
-| Qwen3.8 27B | `qwen3.8-27b` | chat | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | Step 5 Preview | `stepfun/step-5-preview` | chat | 1M | [BlockRun](../providers/blockrun.md) 🆕 |
 | Zen VL | `zen-vl` | chat | 1M | [Hanzo AI](../providers/hanzo-ai.md) |
 
@@ -67,4 +66,4 @@ Chat models that accept **images** as input.
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-24 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

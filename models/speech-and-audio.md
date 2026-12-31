@@ -1,15 +1,19 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🎙️ Free speech & audio models (10)
+# 🎙️ Free speech & audio models (14)
 
 Transcription (speech-to-text), text-to-speech and audio models.
 
 | Model | Model ID | Type | Context | Provider |
 |---|---|---|---|---|
+| aura-2-en | `aura-2-en` | speech | — | [NexRoute](../providers/nexroute.md) 🆕 |
+| aura-2-es | `aura-2-es` | speech | — | [NexRoute](../providers/nexroute.md) 🆕 |
+| nova-3 | `nova-3` | transcription | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | nvr-tts-de-de | `nvr-tts-de-de` | speech | — | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | nvr-tts-en-us | `nvr-tts-en-us` | speech | — | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | nvr-tts-es-es | `nvr-tts-es-es` | speech | — | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
 | nvr-tts-it-it | `nvr-tts-it-it` | speech | — | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
+| whisper | `whisper` | transcription | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | Whisper Large v3 | `whisper-large-v3` | transcription | — | [Groq](../providers/groq.md) |
 | Whisper Large v3 | `whisper-large-v3` | transcription | — | [Scaleway Generative APIs](../providers/scaleway-generative-apis.md) |
 | Whisper Large v3 Turbo | `@cf/openai/whisper-large-v3-turbo` | transcription | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
@@ -26,4 +30,4 @@ Transcription (speech-to-text), text-to-speech and audio models.
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-24 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

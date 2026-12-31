@@ -1,19 +1,26 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🔢 Free embedding & rerank models (15)
+# 🔢 Free embedding & rerank models (22)
 
 For RAG, search and clustering. Also see [Voyage AI](../providers/voyage-ai.md), [Jina AI](../providers/jina-ai.md) and [Mixedbread](../providers/mixedbread.md).
 
 | Model | Model ID | Type | Context | Provider |
 |---|---|---|---|---|
+| bge-base-en-v1.5 | `bge-base-en-v1.5` | embedding | — | [NexRoute](../providers/nexroute.md) 🆕 |
+| bge-large-en-v1.5 | `bge-large-en-v1.5` | embedding | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | BGE-M3 (embeddings) | `bge-m3` | embedding | 8K | [FreeInference](../providers/freeinference.md) |
+| BGE-M3 (embeddings) | `bge-m3` | embedding | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | BGE-M3 (embeddings) | `bge-m3` | embedding | 8K | [OVH AI Endpoints](../providers/ovh-ai-endpoints.md) |
+| bge-small-en-v1.5 | `bge-small-en-v1.5` | embedding | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | EmbeddingGemma 2 270M | `embeddinggemma-2:270m` | embedding | — | [Inpherio](../providers/inpherio.md) |
+| embeddinggemma-2 | `embeddinggemma-2` | embedding | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | Jina Embeddings v3 | `jina-embeddings-v3` | embedding | 8K | [Jina AI (Embeddings / Reader API)](../providers/jina-ai.md) |
 | Jina Embeddings v5 Omni Small | `jina-embeddings-v5-omni-small` | embedding | — | [Jina AI (Embeddings / Reader API)](../providers/jina-ai.md) |
 | Jina Embeddings v5 Text Nano | `jina-embeddings-v5-text-nano` | embedding | — | [Jina AI (Embeddings / Reader API)](../providers/jina-ai.md) |
 | Jina Embeddings v5 Text Small | `jina-embeddings-v5-text-small` | embedding | — | [Jina AI (Embeddings / Reader API)](../providers/jina-ai.md) |
+| plamo-embedding-1b | `plamo-embedding-1b` | embedding | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | Qwen3 Embedding 0.6B | `qwen3-embedding:0.6b` | embedding | — | [Inpherio](../providers/inpherio.md) |
+| Qwen3 Embedding 0.6B | `qwen3-embedding-0.6b` | embedding | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | Rerank 2.5 | `rerank-2.5` | rerank | — | [Voyage AI (embeddings & rerankers)](../providers/voyage-ai.md) |
 | SEA-LION Embedding 600M | `aisingapore/SEA-LION-ModernBERT-Embedding-600M` | embedding | 8K | [SEA-LION API](../providers/sea-lion-api.md) |
 | Voyage 4 | `voyage-4` | embedding | — | [Voyage AI (embeddings & rerankers)](../providers/voyage-ai.md) |
@@ -31,4 +38,4 @@ For RAG, search and clustering. Also see [Voyage AI](../providers/voyage-ai.md),
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-24 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

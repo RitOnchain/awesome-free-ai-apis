@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
-# 🎨 Free image & video models (14)
+# 🎨 Free image & video models (17)
 
 Image generation, video generation and OCR.
 
@@ -9,8 +9,11 @@ Image generation, video generation and OCR.
 | Agnes Image 2.1 Flash (image) | `agnes-image-2.1-flash` | image | — | [Agnes AI](../providers/agnes-ai.md) |
 | CogVideoX-Flash | `cogvideox-flash` | video | — | [NovAI](../providers/novai.md) 🆕 |
 | CogView-3-Flash | `cogview-3-flash` | image | — | [NovAI](../providers/novai.md) 🆕 |
+| flux-2-klein-4b | `flux-2-klein-4b` | image | — | [NexRoute](../providers/nexroute.md) 🆕 |
+| flux-2-klein-9b | `flux-2-klein-9b` | image | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | FLUX.1 Schnell | `flux-1-schnell` | image | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | FLUX.2 Dev (image) | `@cf/black-forest-labs/flux-2-dev` | image | — | [Cloudflare Workers AI](../providers/cloudflare-workers-ai.md) |
+| FLUX.2 Dev (image) | `flux-2-dev` | image | — | [NexRoute](../providers/nexroute.md) 🆕 |
 | GLM OCR | `zai-org/glm-ocr` | ocr | 8K | [VLM Run Gateway](../providers/vlm-run-gateway.md) |
 | GPT-OSS Safeguard 20B | `openai/gpt-oss-safeguard-20b` | moderation | 131K | [Groq](../providers/groq.md) |
 | GPT-OSS Safeguard 20B | `openai/gpt-oss-safeguard-20b` | moderation | 131K | [LLMTR](../providers/llmtr.md) |
@@ -30,4 +33,4 @@ Image generation, video generation and OCR.
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-24 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-31 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
