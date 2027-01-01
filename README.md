@@ -230,6 +230,7 @@ claude
 | [Logfare](providers/logfare.md) 🆕 | `https://logfare.ai` | Fair-use limits (figures not published) |
 | [Z.AI (GLM)](providers/z-ai.md) | `https://api.z.ai/api/anthropic` | ~1 request/second (Flash models) · ~1,000 requests/day (Flash tier) |
 | [OpenRouter](providers/openrouter.md) | `https://openrouter.ai/api` | 20 requests/minute · 50 requests/day (up to 1000 with $10 topup) |
+| [Jarbird](https://jarbird.com) | `https://jarbird.com/api/v1` | OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price). |
 
 Every other provider works through a small proxy, and local models work fully offline: **[full Claude Code guide →](guides/claude-code-with-free-models.md)** · [all 10 Anthropic-compatible providers →](providers/anthropic-compatible.md)
 
